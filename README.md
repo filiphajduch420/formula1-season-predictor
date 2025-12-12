@@ -119,6 +119,7 @@ Níže jsou uvedeny finální statistiky porovnávající predikci AI s reálný
 | **Oscar Piastri** | 6 | 0 |
 | **George Russell** | 2 | 0 |
 | **Charles Leclerc** | 1 | 3 |
+
 ![Pole Positions](graphs/03_pole_positions.png)
 
 
@@ -137,6 +138,7 @@ Níže jsou uvedeny finální statistiky porovnávající predikci AI s reálný
 | **Isack Hadjar** | 1 | 0 |
 | **Nico Hulkenberg** | 1 | 0 |
 | **Liam Lawson** | 0 | 1 |
+
 ![Podiums](graphs/05_podiums.png)
 
 ---
@@ -190,3 +192,16 @@ pip install pandas numpy scikit-learn xgboost matplotlib seaborn
 
 # 2. Spuštění pipeline
 python main.py
+```
+
+## 🧐 Závěrečné vyhodnocení modelu
+
+Model dosáhl celkové průměrné chyby **3.66 pozice** na závod.
+
+1.  **Setrvačnost (Red Bull Bias):** Model silně nadhodnotil Maxe Verstappena (+88 bodů, +11 Pole Positions). Důvodem je trénink na datech 2022/23, kdy Red Bull dominoval. Model nedokázal plně predikovat vyrovnání pole v roce 2025.
+2.  **Slepé místo (Williams):** Největším selháním byl Alexander Albon (+65 bodů v realitě oproti predikci). Model pracující s historií nedokázal odhalit technický skok týmu Williams.
+3.  **Přesnost na špičce:** U McLarenu a Ferrari byl model extrémně přesný (rozdíl u Norrise jen 13 bodů, u Leclerca stejná pozice).
+
+**Závěr:** XGBoost se osvědčil pro predikci stabilních výkonů, ale hůře reaguje na náhlé technické změny (skoková zlepšení týmů).
+
+---
