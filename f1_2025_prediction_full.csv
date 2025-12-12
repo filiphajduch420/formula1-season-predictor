@@ -1,0 +1,1199 @@
+Track,Session_Type,Driver,Team,Starting Grid,Position,Pred_Position,Points_Real,Points_Pred
+Abu Dhabi,Quali,Lando Norris,McLaren,-1.0,2.0,1,0,0
+Abu Dhabi,Quali,Oscar Piastri,McLaren,-1.0,3.0,2,0,0
+Abu Dhabi,Quali,Max Verstappen,Red Bull Racing,-1.0,1.0,3,0,0
+Abu Dhabi,Quali,Charles Leclerc,Ferrari,-1.0,5.0,4,0,0
+Abu Dhabi,Quali,George Russell,Mercedes,-1.0,4.0,5,0,0
+Abu Dhabi,Quali,Fernando Alonso,Aston Martin,-1.0,6.0,6,0,0
+Abu Dhabi,Quali,Isack Hadjar,Racing Bulls,-1.0,9.0,7,0,0
+Abu Dhabi,Quali,Liam Lawson,Racing Bulls,-1.0,13.0,8,0,0
+Abu Dhabi,Quali,Pierre Gasly,Alpine,-1.0,19.0,9,0,0
+Abu Dhabi,Quali,Kimi Antonelli,Mercedes,-1.0,14.0,10,0,0
+Abu Dhabi,Quali,Carlos Sainz,Williams,-1.0,12.0,11,0,0
+Abu Dhabi,Quali,Nico Hulkenberg,Kick Sauber,-1.0,18.0,12,0,0
+Abu Dhabi,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,10.0,13,0,0
+Abu Dhabi,Quali,Lewis Hamilton,Ferrari,-1.0,16.0,14,0,0
+Abu Dhabi,Quali,Esteban Ocon,Haas,-1.0,8.0,15,0,0
+Abu Dhabi,Quali,Oliver Bearman,Haas,-1.0,11.0,16,0,0
+Abu Dhabi,Quali,Franco Colapinto,Alpine,-1.0,20.0,17,0,0
+Abu Dhabi,Quali,Lance Stroll,Aston Martin,-1.0,15.0,18,0,0
+Abu Dhabi,Quali,Alexander Albon,Williams,-1.0,17.0,19,0,0
+Abu Dhabi,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,7.0,20,0,0
+Abu Dhabi,Race,Max Verstappen,Red Bull Racing,1.0,1.0,1,25,25
+Abu Dhabi,Race,Lando Norris,McLaren,2.0,3.0,2,15,18
+Abu Dhabi,Race,George Russell,Mercedes,4.0,5.0,3,10,15
+Abu Dhabi,Race,Oscar Piastri,McLaren,3.0,2.0,4,18,12
+Abu Dhabi,Race,Charles Leclerc,Ferrari,5.0,4.0,5,12,10
+Abu Dhabi,Race,Fernando Alonso,Aston Martin,6.0,6.0,6,8,8
+Abu Dhabi,Race,Isack Hadjar,Racing Bulls,9.0,17.0,7,0,6
+Abu Dhabi,Race,Kimi Antonelli,Mercedes,14.0,15.0,8,0,4
+Abu Dhabi,Race,Esteban Ocon,Haas,8.0,7.0,9,6,2
+Abu Dhabi,Race,Carlos Sainz,Williams,12.0,13.0,10,0,1
+Abu Dhabi,Race,Gabriel Bortoleto,Kick Sauber,7.0,11.0,11,0,0
+Abu Dhabi,Race,Yuki Tsunoda,Red Bull Racing,10.0,14.0,12,0,0
+Abu Dhabi,Race,Liam Lawson,Racing Bulls,13.0,18.0,13,0,0
+Abu Dhabi,Race,Oliver Bearman,Haas,11.0,12.0,14,0,0
+Abu Dhabi,Race,Lewis Hamilton,Ferrari,16.0,8.0,15,4,0
+Abu Dhabi,Race,Lance Stroll,Aston Martin,15.0,10.0,16,1,0
+Abu Dhabi,Race,Alexander Albon,Williams,17.0,16.0,17,0,0
+Abu Dhabi,Race,Pierre Gasly,Alpine,19.0,19.0,18,0,0
+Abu Dhabi,Race,Nico Hulkenberg,Kick Sauber,18.0,9.0,19,2,0
+Abu Dhabi,Race,Franco Colapinto,Alpine,20.0,20.0,20,0,0
+Australia,Quali,Max Verstappen,Red Bull Racing,-1.0,3.0,1,0,0
+Australia,Quali,Charles Leclerc,Ferrari,-1.0,7.0,2,0,0
+Australia,Quali,Lando Norris,McLaren,-1.0,1.0,3,0,0
+Australia,Quali,George Russell,Mercedes,-1.0,4.0,4,0,0
+Australia,Quali,Oscar Piastri,McLaren,-1.0,2.0,5,0,0
+Australia,Quali,Lewis Hamilton,Ferrari,-1.0,8.0,6,0,0
+Australia,Quali,Carlos Sainz,Williams,-1.0,10.0,7,0,0
+Australia,Quali,Nico Hulkenberg,Kick Sauber,-1.0,17.0,8,0,0
+Australia,Quali,Pierre Gasly,Alpine,-1.0,9.0,9,0,0
+Australia,Quali,Fernando Alonso,Aston Martin,-1.0,12.0,10,0,0
+Australia,Quali,Liam Lawson,Red Bull Racing,-1.0,18.0,11,0,0
+Australia,Quali,Lance Stroll,Aston Martin,-1.0,13.0,12,0,0
+Australia,Quali,Alexander Albon,Williams,-1.0,6.0,13,0,0
+Australia,Quali,Yuki Tsunoda,Racing Bulls,-1.0,5.0,14,0,0
+Australia,Quali,Oliver Bearman,Haas,-1.0,20.0,15,0,0
+Australia,Quali,Esteban Ocon,Haas,-1.0,19.0,16,0,0
+Australia,Quali,Jack Doohan,Alpine,-1.0,14.0,17,0,0
+Australia,Quali,Kimi Antonelli,Mercedes,-1.0,16.0,18,0,0
+Australia,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,15.0,19,0,0
+Australia,Quali,Isack Hadjar,Racing Bulls,-1.0,11.0,20,0,0
+Australia,Race,Lando Norris,McLaren,1.0,1.0,1,25,25
+Australia,Race,Oscar Piastri,McLaren,2.0,9.0,2,2,18
+Australia,Race,George Russell,Mercedes,4.0,3.0,3,15,15
+Australia,Race,Max Verstappen,Red Bull Racing,3.0,2.0,4,18,12
+Australia,Race,Charles Leclerc,Ferrari,7.0,8.0,5,4,10
+Australia,Race,Yuki Tsunoda,Racing Bulls,5.0,12.0,6,0,8
+Australia,Race,Isack Hadjar,Racing Bulls,11.0,20.0,7,0,6
+Australia,Race,Lewis Hamilton,Ferrari,8.0,10.0,8,1,4
+Australia,Race,Alexander Albon,Williams,6.0,5.0,9,10,2
+Australia,Race,Carlos Sainz,Williams,10.0,20.0,10,0,1
+Australia,Race,Fernando Alonso,Aston Martin,12.0,20.0,11,0,0
+Australia,Race,Pierre Gasly,Alpine,9.0,11.0,12,0,0
+Australia,Race,Kimi Antonelli,Mercedes,16.0,4.0,13,12,0
+Australia,Race,Lance Stroll,Aston Martin,13.0,6.0,14,8,0
+Australia,Race,Jack Doohan,Alpine,14.0,20.0,15,0,0
+Australia,Race,Gabriel Bortoleto,Kick Sauber,15.0,20.0,16,0,0
+Australia,Race,Nico Hulkenberg,Kick Sauber,17.0,7.0,17,6,0
+Australia,Race,Liam Lawson,Red Bull Racing,18.0,20.0,18,0,0
+Australia,Race,Oliver Bearman,Haas,20.0,14.0,19,0,0
+Australia,Race,Esteban Ocon,Haas,19.0,13.0,20,0,0
+Austria,Quali,Max Verstappen,Red Bull Racing,-1.0,7.0,1,0,0
+Austria,Quali,Lando Norris,McLaren,-1.0,1.0,2,0,0
+Austria,Quali,Oscar Piastri,McLaren,-1.0,3.0,3,0,0
+Austria,Quali,Charles Leclerc,Ferrari,-1.0,2.0,4,0,0
+Austria,Quali,Lewis Hamilton,Ferrari,-1.0,4.0,5,0,0
+Austria,Quali,George Russell,Mercedes,-1.0,5.0,6,0,0
+Austria,Quali,Fernando Alonso,Aston Martin,-1.0,11.0,7,0,0
+Austria,Quali,Kimi Antonelli,Mercedes,-1.0,9.0,8,0,0
+Austria,Quali,Isack Hadjar,Racing Bulls,-1.0,13.0,9,0,0
+Austria,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,18.0,10,0,0
+Austria,Quali,Esteban Ocon,Haas,-1.0,17.0,11,0,0
+Austria,Quali,Alexander Albon,Williams,-1.0,12.0,12,0,0
+Austria,Quali,Pierre Gasly,Alpine,-1.0,10.0,13,0,0
+Austria,Quali,Liam Lawson,Racing Bulls,-1.0,6.0,14,0,0
+Austria,Quali,Franco Colapinto,Alpine,-1.0,14.0,15,0,0
+Austria,Quali,Oliver Bearman,Haas,-1.0,15.0,16,0,0
+Austria,Quali,Nico Hulkenberg,Kick Sauber,-1.0,20.0,17,0,0
+Austria,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,8.0,18,0,0
+Austria,Quali,Carlos Sainz,Williams,-1.0,19.0,19,0,0
+Austria,Quali,Lance Stroll,Aston Martin,-1.0,16.0,20,0,0
+Austria,Race,Charles Leclerc,Ferrari,2.0,3.0,1,15,25
+Austria,Race,Lando Norris,McLaren,1.0,1.0,2,25,18
+Austria,Race,Oscar Piastri,McLaren,3.0,2.0,3,18,15
+Austria,Race,Lewis Hamilton,Ferrari,4.0,4.0,4,12,12
+Austria,Race,Max Verstappen,Red Bull Racing,7.0,20.0,5,0,10
+Austria,Race,George Russell,Mercedes,5.0,5.0,6,10,8
+Austria,Race,Liam Lawson,Racing Bulls,6.0,6.0,7,8,6
+Austria,Race,Kimi Antonelli,Mercedes,9.0,20.0,8,0,4
+Austria,Race,Gabriel Bortoleto,Kick Sauber,8.0,8.0,9,4,2
+Austria,Race,Fernando Alonso,Aston Martin,11.0,7.0,10,6,1
+Austria,Race,Isack Hadjar,Racing Bulls,13.0,12.0,11,0,0
+Austria,Race,Pierre Gasly,Alpine,10.0,13.0,12,0,0
+Austria,Race,Alexander Albon,Williams,12.0,20.0,13,0,0
+Austria,Race,Franco Colapinto,Alpine,14.0,15.0,14,0,0
+Austria,Race,Carlos Sainz,Williams,19.0,20.0,15,0,0
+Austria,Race,Lance Stroll,Aston Martin,16.0,14.0,16,0,0
+Austria,Race,Nico Hulkenberg,Kick Sauber,20.0,9.0,17,2,0
+Austria,Race,Esteban Ocon,Haas,17.0,10.0,18,1,0
+Austria,Race,Oliver Bearman,Haas,15.0,11.0,19,0,0
+Austria,Race,Yuki Tsunoda,Red Bull Racing,18.0,16.0,20,0,0
+Azerbaijan,Quali,Max Verstappen,Red Bull Racing,-1.0,1.0,1,0,0
+Azerbaijan,Quali,Charles Leclerc,Ferrari,-1.0,10.0,2,0,0
+Azerbaijan,Quali,Lando Norris,McLaren,-1.0,7.0,3,0,0
+Azerbaijan,Quali,Oscar Piastri,McLaren,-1.0,9.0,4,0,0
+Azerbaijan,Quali,George Russell,Mercedes,-1.0,5.0,5,0,0
+Azerbaijan,Quali,Lewis Hamilton,Ferrari,-1.0,12.0,6,0,0
+Azerbaijan,Quali,Fernando Alonso,Aston Martin,-1.0,11.0,7,0,0
+Azerbaijan,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,13.0,8,0,0
+Azerbaijan,Quali,Kimi Antonelli,Mercedes,-1.0,4.0,9,0,0
+Azerbaijan,Quali,Isack Hadjar,Racing Bulls,-1.0,8.0,10,0,0
+Azerbaijan,Quali,Franco Colapinto,Alpine,-1.0,16.0,11,0,0
+Azerbaijan,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,6.0,12,0,0
+Azerbaijan,Quali,Liam Lawson,Racing Bulls,-1.0,3.0,13,0,0
+Azerbaijan,Quali,Carlos Sainz,Williams,-1.0,2.0,14,0,0
+Azerbaijan,Quali,Oliver Bearman,Haas,-1.0,15.0,15,0,0
+Azerbaijan,Quali,Alexander Albon,Williams,-1.0,19.0,16,0,0
+Azerbaijan,Quali,Pierre Gasly,Alpine,-1.0,18.0,17,0,0
+Azerbaijan,Quali,Lance Stroll,Aston Martin,-1.0,14.0,18,0,0
+Azerbaijan,Quali,Esteban Ocon,Haas,-1.0,20.0,19,0,0
+Azerbaijan,Quali,Nico Hulkenberg,Kick Sauber,-1.0,17.0,20,0,0
+Azerbaijan,Race,Max Verstappen,Red Bull Racing,1.0,1.0,1,25,25
+Azerbaijan,Race,Liam Lawson,Racing Bulls,3.0,5.0,2,10,18
+Azerbaijan,Race,George Russell,Mercedes,5.0,2.0,3,18,15
+Azerbaijan,Race,Kimi Antonelli,Mercedes,4.0,4.0,4,12,12
+Azerbaijan,Race,Lando Norris,McLaren,7.0,7.0,5,6,10
+Azerbaijan,Race,Oscar Piastri,McLaren,9.0,20.0,6,0,8
+Azerbaijan,Race,Carlos Sainz,Williams,2.0,3.0,7,15,6
+Azerbaijan,Race,Yuki Tsunoda,Red Bull Racing,6.0,6.0,8,8,4
+Azerbaijan,Race,Isack Hadjar,Racing Bulls,8.0,10.0,9,1,2
+Azerbaijan,Race,Charles Leclerc,Ferrari,10.0,9.0,10,2,1
+Azerbaijan,Race,Lewis Hamilton,Ferrari,12.0,8.0,11,4,0
+Azerbaijan,Race,Fernando Alonso,Aston Martin,11.0,15.0,12,0,0
+Azerbaijan,Race,Gabriel Bortoleto,Kick Sauber,13.0,11.0,13,0,0
+Azerbaijan,Race,Lance Stroll,Aston Martin,14.0,17.0,14,0,0
+Azerbaijan,Race,Alexander Albon,Williams,19.0,13.0,15,0,0
+Azerbaijan,Race,Franco Colapinto,Alpine,16.0,19.0,16,0,0
+Azerbaijan,Race,Oliver Bearman,Haas,15.0,12.0,17,0,0
+Azerbaijan,Race,Pierre Gasly,Alpine,18.0,18.0,18,0,0
+Azerbaijan,Race,Nico Hulkenberg,Kick Sauber,17.0,16.0,19,0,0
+Azerbaijan,Race,Esteban Ocon,Haas,20.0,14.0,20,0,0
+Bahrain,Quali,Max Verstappen,Red Bull Racing,-1.0,7.0,1,0,0
+Bahrain,Quali,George Russell,Mercedes,-1.0,2.0,2,0,0
+Bahrain,Quali,Lando Norris,McLaren,-1.0,6.0,3,0,0
+Bahrain,Quali,Charles Leclerc,Ferrari,-1.0,3.0,4,0,0
+Bahrain,Quali,Oscar Piastri,McLaren,-1.0,1.0,5,0,0
+Bahrain,Quali,Lewis Hamilton,Ferrari,-1.0,9.0,6,0,0
+Bahrain,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,10.0,7,0,0
+Bahrain,Quali,Kimi Antonelli,Mercedes,-1.0,4.0,8,0,0
+Bahrain,Quali,Isack Hadjar,Racing Bulls,-1.0,12.0,9,0,0
+Bahrain,Quali,Fernando Alonso,Aston Martin,-1.0,13.0,10,0,0
+Bahrain,Quali,Alexander Albon,Williams,-1.0,15.0,11,0,0
+Bahrain,Quali,Oliver Bearman,Haas,-1.0,20.0,12,0,0
+Bahrain,Quali,Pierre Gasly,Alpine,-1.0,5.0,13,0,0
+Bahrain,Quali,Carlos Sainz,Williams,-1.0,8.0,14,0,0
+Bahrain,Quali,Lance Stroll,Aston Martin,-1.0,19.0,15,0,0
+Bahrain,Quali,Jack Doohan,Alpine,-1.0,11.0,16,0,0
+Bahrain,Quali,Esteban Ocon,Haas,-1.0,14.0,17,0,0
+Bahrain,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,18.0,18,0,0
+Bahrain,Quali,Liam Lawson,Racing Bulls,-1.0,17.0,19,0,0
+Bahrain,Quali,Nico Hulkenberg,Kick Sauber,-1.0,16.0,20,0,0
+Bahrain,Race,Oscar Piastri,McLaren,1.0,1.0,1,25,25
+Bahrain,Race,Max Verstappen,Red Bull Racing,7.0,6.0,2,8,18
+Bahrain,Race,George Russell,Mercedes,3.0,2.0,3,18,15
+Bahrain,Race,Charles Leclerc,Ferrari,2.0,4.0,4,12,12
+Bahrain,Race,Kimi Antonelli,Mercedes,5.0,11.0,5,0,10
+Bahrain,Race,Lando Norris,McLaren,6.0,3.0,6,15,8
+Bahrain,Race,Pierre Gasly,Alpine,4.0,7.0,7,6,6
+Bahrain,Race,Lewis Hamilton,Ferrari,9.0,5.0,8,10,4
+Bahrain,Race,Carlos Sainz,Williams,8.0,20.0,9,0,2
+Bahrain,Race,Yuki Tsunoda,Red Bull Racing,10.0,9.0,10,2,1
+Bahrain,Race,Alexander Albon,Williams,15.0,12.0,11,0,0
+Bahrain,Race,Isack Hadjar,Racing Bulls,12.0,13.0,12,0,0
+Bahrain,Race,Jack Doohan,Alpine,11.0,14.0,13,0,0
+Bahrain,Race,Fernando Alonso,Aston Martin,13.0,15.0,14,0,0
+Bahrain,Race,Liam Lawson,Racing Bulls,17.0,16.0,15,0,0
+Bahrain,Race,Esteban Ocon,Haas,14.0,8.0,16,4,0
+Bahrain,Race,Lance Stroll,Aston Martin,19.0,17.0,17,0,0
+Bahrain,Race,Gabriel Bortoleto,Kick Sauber,18.0,18.0,18,0,0
+Bahrain,Race,Nico Hulkenberg,Kick Sauber,16.0,20.0,19,0,0
+Bahrain,Race,Oliver Bearman,Haas,20.0,10.0,20,1,0
+Belgium,Quali,Max Verstappen,Red Bull Racing,-1.0,4.0,1,0,0
+Belgium,Quali,Lando Norris,McLaren,-1.0,1.0,2,0,0
+Belgium,Quali,Oscar Piastri,McLaren,-1.0,2.0,3,0,0
+Belgium,Quali,Charles Leclerc,Ferrari,-1.0,3.0,4,0,0
+Belgium,Quali,George Russell,Mercedes,-1.0,6.0,5,0,0
+Belgium,Quali,Lewis Hamilton,Ferrari,-1.0,16.0,6,0,0
+Belgium,Quali,Kimi Antonelli,Mercedes,-1.0,18.0,7,0,0
+Belgium,Quali,Fernando Alonso,Aston Martin,-1.0,19.0,8,0,0
+Belgium,Quali,Franco Colapinto,Alpine,-1.0,17.0,9,0,0
+Belgium,Quali,Pierre Gasly,Alpine,-1.0,13.0,10,0,0
+Belgium,Quali,Esteban Ocon,Haas,-1.0,11.0,11,0,0
+Belgium,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,7.0,12,0,0
+Belgium,Quali,Oliver Bearman,Haas,-1.0,12.0,13,0,0
+Belgium,Quali,Alexander Albon,Williams,-1.0,5.0,14,0,0
+Belgium,Quali,Liam Lawson,Racing Bulls,-1.0,9.0,15,0,0
+Belgium,Quali,Isack Hadjar,Racing Bulls,-1.0,8.0,16,0,0
+Belgium,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,10.0,17,0,0
+Belgium,Quali,Carlos Sainz,Williams,-1.0,15.0,18,0,0
+Belgium,Quali,Lance Stroll,Aston Martin,-1.0,20.0,19,0,0
+Belgium,Quali,Nico Hulkenberg,Kick Sauber,-1.0,14.0,20,0,0
+Belgium,Race,Oscar Piastri,McLaren,2.0,1.0,1,25,25
+Belgium,Race,Lando Norris,McLaren,1.0,2.0,2,18,18
+Belgium,Race,Charles Leclerc,Ferrari,3.0,3.0,3,15,15
+Belgium,Race,Max Verstappen,Red Bull Racing,4.0,4.0,4,12,12
+Belgium,Race,George Russell,Mercedes,6.0,5.0,5,10,10
+Belgium,Race,Lewis Hamilton,Ferrari,18.0,7.0,6,6,8
+Belgium,Race,Yuki Tsunoda,Red Bull Racing,7.0,13.0,7,0,6
+Belgium,Race,Isack Hadjar,Racing Bulls,8.0,20.0,8,0,4
+Belgium,Race,Liam Lawson,Racing Bulls,9.0,8.0,9,4,2
+Belgium,Race,Alexander Albon,Williams,5.0,6.0,10,8,1
+Belgium,Race,Pierre Gasly,Alpine,13.0,10.0,11,1,0
+Belgium,Race,Gabriel Bortoleto,Kick Sauber,10.0,9.0,12,2,0
+Belgium,Race,Fernando Alonso,Aston Martin,20.0,17.0,13,0,0
+Belgium,Race,Franco Colapinto,Alpine,15.0,19.0,14,0,0
+Belgium,Race,Esteban Ocon,Haas,11.0,15.0,15,0,0
+Belgium,Race,Oliver Bearman,Haas,12.0,11.0,16,0,0
+Belgium,Race,Nico Hulkenberg,Kick Sauber,14.0,12.0,17,0,0
+Belgium,Race,Lance Stroll,Aston Martin,16.0,14.0,18,0,0
+Belgium,Race,Kimi Antonelli,Mercedes,19.0,16.0,19,0,0
+Belgium,Race,Carlos Sainz,Williams,17.0,18.0,20,0,0
+Belgium,Sprint,Lando Norris,McLaren,2.0,3.0,1,6,8
+Belgium,Sprint,Oscar Piastri,McLaren,1.0,2.0,2,7,7
+Belgium,Sprint,Charles Leclerc,Ferrari,3.0,4.0,3,5,6
+Belgium,Sprint,Max Verstappen,Red Bull Racing,4.0,1.0,4,8,5
+Belgium,Sprint,George Russell,Mercedes,5.0,12.0,5,0,4
+Belgium,Sprint,Lewis Hamilton,Ferrari,7.0,15.0,6,0,3
+Belgium,Sprint,Liam Lawson,Racing Bulls,8.0,10.0,7,0,2
+Belgium,Sprint,Alexander Albon,Williams,6.0,16.0,8,0,1
+Belgium,Sprint,Gabriel Bortoleto,Kick Sauber,9.0,9.0,9,0,0
+Belgium,Sprint,Yuki Tsunoda,Red Bull Racing,13.0,11.0,10,0,0
+Belgium,Sprint,Pierre Gasly,Alpine,10.0,20.0,11,0,0
+Belgium,Sprint,Lance Stroll,Aston Martin,14.0,13.0,12,0,0
+Belgium,Sprint,Oliver Bearman,Haas,11.0,7.0,13,2,0
+Belgium,Sprint,Nico Hulkenberg,Kick Sauber,12.0,18.0,14,0,0
+Belgium,Sprint,Kimi Antonelli,Mercedes,16.0,17.0,15,0,0
+Belgium,Sprint,Fernando Alonso,Aston Martin,17.0,14.0,16,0,0
+Belgium,Sprint,Esteban Ocon,Haas,15.0,5.0,17,4,0
+Belgium,Sprint,Franco Colapinto,Alpine,19.0,19.0,18,0,0
+Belgium,Sprint,Isack Hadjar,Racing Bulls,20.0,8.0,19,1,0
+Belgium,Sprint,Carlos Sainz,Williams,18.0,6.0,20,3,0
+Belgium,Sprint Quali,Max Verstappen,Red Bull Racing,-1.0,2.0,1,0,0
+Belgium,Sprint Quali,Lando Norris,McLaren,-1.0,3.0,2,0,0
+Belgium,Sprint Quali,Oscar Piastri,McLaren,-1.0,1.0,3,0,0
+Belgium,Sprint Quali,George Russell,Mercedes,-1.0,13.0,4,0,0
+Belgium,Sprint Quali,Charles Leclerc,Ferrari,-1.0,4.0,5,0,0
+Belgium,Sprint Quali,Kimi Antonelli,Mercedes,-1.0,20.0,6,0,0
+Belgium,Sprint Quali,Lewis Hamilton,Ferrari,-1.0,18.0,7,0,0
+Belgium,Sprint Quali,Fernando Alonso,Aston Martin,-1.0,14.0,8,0,0
+Belgium,Sprint Quali,Liam Lawson,Racing Bulls,-1.0,11.0,9,0,0
+Belgium,Sprint Quali,Carlos Sainz,Williams,-1.0,6.0,10,0,0
+Belgium,Sprint Quali,Esteban Ocon,Haas,-1.0,5.0,11,0,0
+Belgium,Sprint Quali,Isack Hadjar,Racing Bulls,-1.0,9.0,12,0,0
+Belgium,Sprint Quali,Gabriel Bortoleto,Kick Sauber,-1.0,10.0,13,0,0
+Belgium,Sprint Quali,Yuki Tsunoda,Red Bull Racing,-1.0,12.0,14,0,0
+Belgium,Sprint Quali,Alexander Albon,Williams,-1.0,16.0,15,0,0
+Belgium,Sprint Quali,Pierre Gasly,Alpine,-1.0,8.0,16,0,0
+Belgium,Sprint Quali,Oliver Bearman,Haas,-1.0,7.0,17,0,0
+Belgium,Sprint Quali,Lance Stroll,Aston Martin,-1.0,15.0,18,0,0
+Belgium,Sprint Quali,Franco Colapinto,Alpine,-1.0,19.0,19,0,0
+Belgium,Sprint Quali,Nico Hulkenberg,Kick Sauber,-1.0,17.0,20,0,0
+Brazil,Quali,Max Verstappen,Red Bull Racing,-1.0,16.0,1,0,0
+Brazil,Quali,Lando Norris,McLaren,-1.0,1.0,2,0,0
+Brazil,Quali,Charles Leclerc,Ferrari,-1.0,3.0,3,0,0
+Brazil,Quali,George Russell,Mercedes,-1.0,6.0,4,0,0
+Brazil,Quali,Lewis Hamilton,Ferrari,-1.0,13.0,5,0,0
+Brazil,Quali,Oscar Piastri,McLaren,-1.0,4.0,6,0,0
+Brazil,Quali,Kimi Antonelli,Mercedes,-1.0,2.0,7,0,0
+Brazil,Quali,Fernando Alonso,Aston Martin,-1.0,11.0,8,0,0
+Brazil,Quali,Liam Lawson,Racing Bulls,-1.0,7.0,9,0,0
+Brazil,Quali,Oliver Bearman,Haas,-1.0,8.0,10,0,0
+Brazil,Quali,Esteban Ocon,Haas,-1.0,17.0,11,0,0
+Brazil,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,19.0,12,0,0
+Brazil,Quali,Pierre Gasly,Alpine,-1.0,9.0,13,0,0
+Brazil,Quali,Franco Colapinto,Alpine,-1.0,18.0,14,0,0
+Brazil,Quali,Isack Hadjar,Racing Bulls,-1.0,5.0,15,0,0
+Brazil,Quali,Carlos Sainz,Williams,-1.0,15.0,16,0,0
+Brazil,Quali,Nico Hulkenberg,Kick Sauber,-1.0,10.0,17,0,0
+Brazil,Quali,Alexander Albon,Williams,-1.0,12.0,18,0,0
+Brazil,Quali,Lance Stroll,Aston Martin,-1.0,14.0,19,0,0
+Brazil,Race,Lando Norris,McLaren,1.0,1.0,1,25,25
+Brazil,Race,Kimi Antonelli,Mercedes,2.0,2.0,2,18,18
+Brazil,Race,Charles Leclerc,Ferrari,3.0,20.0,3,0,15
+Brazil,Race,Oscar Piastri,McLaren,4.0,5.0,4,10,12
+Brazil,Race,George Russell,Mercedes,6.0,4.0,5,12,10
+Brazil,Race,Max Verstappen,Red Bull Racing,19.0,3.0,6,15,8
+Brazil,Race,Isack Hadjar,Racing Bulls,5.0,8.0,7,4,6
+Brazil,Race,Oliver Bearman,Haas,8.0,6.0,8,8,4
+Brazil,Race,Lewis Hamilton,Ferrari,13.0,20.0,9,0,2
+Brazil,Race,Liam Lawson,Racing Bulls,7.0,7.0,10,6,1
+Brazil,Race,Pierre Gasly,Alpine,9.0,10.0,11,1,0
+Brazil,Race,Fernando Alonso,Aston Martin,11.0,14.0,12,0,0
+Brazil,Race,Lance Stroll,Aston Martin,14.0,16.0,13,0,0
+Brazil,Race,Alexander Albon,Williams,12.0,11.0,14,0,0
+Brazil,Race,Franco Colapinto,Alpine,16.0,15.0,15,0,0
+Brazil,Race,Yuki Tsunoda,Red Bull Racing,17.0,17.0,16,0,0
+Brazil,Race,Carlos Sainz,Williams,15.0,13.0,17,0,0
+Brazil,Race,Esteban Ocon,Haas,20.0,12.0,18,0,0
+Brazil,Race,Gabriel Bortoleto,Kick Sauber,18.0,20.0,19,0,0
+Brazil,Race,Nico Hulkenberg,Kick Sauber,71.0,9.0,20,2,0
+Brazil,Sprint,Lando Norris,McLaren,1.0,1.0,1,8,8
+Brazil,Sprint,Kimi Antonelli,Mercedes,2.0,2.0,2,7,7
+Brazil,Sprint,George Russell,Mercedes,4.0,3.0,3,6,6
+Brazil,Sprint,Oscar Piastri,McLaren,3.0,20.0,4,0,5
+Brazil,Sprint,Max Verstappen,Red Bull Racing,6.0,4.0,5,5,4
+Brazil,Sprint,Charles Leclerc,Ferrari,8.0,5.0,6,4,3
+Brazil,Sprint,Fernando Alonso,Aston Martin,5.0,6.0,7,3,2
+Brazil,Sprint,Isack Hadjar,Racing Bulls,9.0,10.0,8,0,1
+Brazil,Sprint,Lewis Hamilton,Ferrari,11.0,7.0,9,2,0
+Brazil,Sprint,Lance Stroll,Aston Martin,7.0,9.0,10,0,0
+Brazil,Sprint,Pierre Gasly,Alpine,13.0,8.0,11,1,0
+Brazil,Sprint,Alexander Albon,Williams,12.0,17.0,12,0,0
+Brazil,Sprint,Nico Hulkenberg,Kick Sauber,10.0,15.0,13,0,0
+Brazil,Sprint,Franco Colapinto,Alpine,16.0,20.0,14,0,0
+Brazil,Sprint,Carlos Sainz,Williams,20.0,14.0,15,0,0
+Brazil,Sprint,Oliver Bearman,Haas,15.0,12.0,16,0,0
+Brazil,Sprint,Gabriel Bortoleto,Kick Sauber,14.0,18.0,17,0,0
+Brazil,Sprint,Liam Lawson,Racing Bulls,17.0,16.0,18,0,0
+Brazil,Sprint,Yuki Tsunoda,Red Bull Racing,19.0,13.0,19,0,0
+Brazil,Sprint,Esteban Ocon,Haas,18.0,11.0,20,0,0
+Brazil,Sprint Quali,Max Verstappen,Red Bull Racing,-1.0,6.0,1,0,0
+Brazil,Sprint Quali,Lando Norris,McLaren,-1.0,1.0,2,0,0
+Brazil,Sprint Quali,Oscar Piastri,McLaren,-1.0,3.0,3,0,0
+Brazil,Sprint Quali,Charles Leclerc,Ferrari,-1.0,8.0,4,0,0
+Brazil,Sprint Quali,George Russell,Mercedes,-1.0,4.0,5,0,0
+Brazil,Sprint Quali,Kimi Antonelli,Mercedes,-1.0,2.0,6,0,0
+Brazil,Sprint Quali,Isack Hadjar,Racing Bulls,-1.0,9.0,7,0,0
+Brazil,Sprint Quali,Lewis Hamilton,Ferrari,-1.0,11.0,8,0,0
+Brazil,Sprint Quali,Liam Lawson,Racing Bulls,-1.0,17.0,9,0,0
+Brazil,Sprint Quali,Pierre Gasly,Alpine,-1.0,13.0,10,0,0
+Brazil,Sprint Quali,Fernando Alonso,Aston Martin,-1.0,5.0,11,0,0
+Brazil,Sprint Quali,Carlos Sainz,Williams,-1.0,20.0,12,0,0
+Brazil,Sprint Quali,Alexander Albon,Williams,-1.0,12.0,13,0,0
+Brazil,Sprint Quali,Yuki Tsunoda,Red Bull Racing,-1.0,18.0,14,0,0
+Brazil,Sprint Quali,Esteban Ocon,Haas,-1.0,19.0,15,0,0
+Brazil,Sprint Quali,Oliver Bearman,Haas,-1.0,15.0,16,0,0
+Brazil,Sprint Quali,Lance Stroll,Aston Martin,-1.0,7.0,17,0,0
+Brazil,Sprint Quali,Nico Hulkenberg,Kick Sauber,-1.0,10.0,18,0,0
+Brazil,Sprint Quali,Franco Colapinto,Alpine,-1.0,16.0,19,0,0
+Brazil,Sprint Quali,Gabriel Bortoleto,Kick Sauber,-1.0,14.0,20,0,0
+Canada,Quali,Max Verstappen,Red Bull Racing,-1.0,2.0,1,0,0
+Canada,Quali,Lando Norris,McLaren,-1.0,7.0,2,0,0
+Canada,Quali,Oscar Piastri,McLaren,-1.0,3.0,3,0,0
+Canada,Quali,Lewis Hamilton,Ferrari,-1.0,5.0,4,0,0
+Canada,Quali,Charles Leclerc,Ferrari,-1.0,8.0,5,0,0
+Canada,Quali,George Russell,Mercedes,-1.0,1.0,6,0,0
+Canada,Quali,Fernando Alonso,Aston Martin,-1.0,6.0,7,0,0
+Canada,Quali,Isack Hadjar,Racing Bulls,-1.0,9.0,8,0,0
+Canada,Quali,Kimi Antonelli,Mercedes,-1.0,4.0,9,0,0
+Canada,Quali,Esteban Ocon,Haas,-1.0,15.0,10,0,0
+Canada,Quali,Liam Lawson,Racing Bulls,-1.0,19.0,11,0,0
+Canada,Quali,Lance Stroll,Aston Martin,-1.0,18.0,12,0,0
+Canada,Quali,Franco Colapinto,Alpine,-1.0,12.0,13,0,0
+Canada,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,11.0,14,0,0
+Canada,Quali,Pierre Gasly,Alpine,-1.0,20.0,15,0,0
+Canada,Quali,Alexander Albon,Williams,-1.0,10.0,16,0,0
+Canada,Quali,Carlos Sainz,Williams,-1.0,17.0,17,0,0
+Canada,Quali,Oliver Bearman,Haas,-1.0,14.0,18,0,0
+Canada,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,16.0,19,0,0
+Canada,Quali,Nico Hulkenberg,Kick Sauber,-1.0,13.0,20,0,0
+Canada,Race,Max Verstappen,Red Bull Racing,2.0,2.0,1,18,25
+Canada,Race,George Russell,Mercedes,1.0,1.0,2,25,18
+Canada,Race,Oscar Piastri,McLaren,3.0,4.0,3,12,15
+Canada,Race,Lewis Hamilton,Ferrari,5.0,6.0,4,8,12
+Canada,Race,Lando Norris,McLaren,7.0,18.0,5,0,10
+Canada,Race,Charles Leclerc,Ferrari,8.0,5.0,6,10,8
+Canada,Race,Fernando Alonso,Aston Martin,6.0,7.0,7,6,6
+Canada,Race,Kimi Antonelli,Mercedes,4.0,3.0,8,15,4
+Canada,Race,Isack Hadjar,Racing Bulls,12.0,16.0,9,0,2
+Canada,Race,Alexander Albon,Williams,9.0,20.0,10,0,1
+Canada,Race,Franco Colapinto,Alpine,10.0,13.0,11,0,0
+Canada,Race,Nico Hulkenberg,Kick Sauber,11.0,8.0,12,4,0
+Canada,Race,Lance Stroll,Aston Martin,17.0,17.0,13,0,0
+Canada,Race,Esteban Ocon,Haas,14.0,9.0,14,2,0
+Canada,Race,Carlos Sainz,Williams,16.0,10.0,15,1,0
+Canada,Race,Oliver Bearman,Haas,13.0,11.0,16,0,0
+Canada,Race,Gabriel Bortoleto,Kick Sauber,15.0,14.0,17,0,0
+Canada,Race,Liam Lawson,Racing Bulls,19.0,20.0,18,0,0
+Canada,Race,Yuki Tsunoda,Red Bull Racing,18.0,12.0,19,0,0
+Canada,Race,Pierre Gasly,Alpine,20.0,15.0,20,0,0
+China,Quali,Max Verstappen,Red Bull Racing,-1.0,4.0,1,0,0
+China,Quali,Lando Norris,McLaren,-1.0,3.0,2,0,0
+China,Quali,Oscar Piastri,McLaren,-1.0,1.0,3,0,0
+China,Quali,Charles Leclerc,Ferrari,-1.0,6.0,4,0,0
+China,Quali,George Russell,Mercedes,-1.0,2.0,5,0,0
+China,Quali,Lewis Hamilton,Ferrari,-1.0,5.0,6,0,0
+China,Quali,Carlos Sainz,Williams,-1.0,15.0,7,0,0
+China,Quali,Pierre Gasly,Alpine,-1.0,16.0,8,0,0
+China,Quali,Fernando Alonso,Aston Martin,-1.0,13.0,9,0,0
+China,Quali,Liam Lawson,Red Bull Racing,-1.0,20.0,10,0,0
+China,Quali,Jack Doohan,Alpine,-1.0,18.0,11,0,0
+China,Quali,Oliver Bearman,Haas,-1.0,17.0,12,0,0
+China,Quali,Kimi Antonelli,Mercedes,-1.0,8.0,13,0,0
+China,Quali,Isack Hadjar,Racing Bulls,-1.0,7.0,14,0,0
+China,Quali,Alexander Albon,Williams,-1.0,10.0,15,0,0
+China,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,19.0,16,0,0
+China,Quali,Yuki Tsunoda,Racing Bulls,-1.0,9.0,17,0,0
+China,Quali,Nico Hulkenberg,Kick Sauber,-1.0,12.0,18,0,0
+China,Quali,Lance Stroll,Aston Martin,-1.0,14.0,19,0,0
+China,Quali,Esteban Ocon,Haas,-1.0,11.0,20,0,0
+China,Race,Oscar Piastri,McLaren,1.0,1.0,1,25,25
+China,Race,George Russell,Mercedes,2.0,3.0,2,15,18
+China,Race,Max Verstappen,Red Bull Racing,4.0,4.0,3,12,15
+China,Race,Lando Norris,McLaren,3.0,2.0,4,18,12
+China,Race,Charles Leclerc,Ferrari,6.0,20.0,5,0,10
+China,Race,Lewis Hamilton,Ferrari,5.0,20.0,6,0,8
+China,Race,Kimi Antonelli,Mercedes,8.0,6.0,7,8,6
+China,Race,Isack Hadjar,Racing Bulls,7.0,11.0,8,0,4
+China,Race,Carlos Sainz,Williams,15.0,10.0,9,1,2
+China,Race,Fernando Alonso,Aston Martin,13.0,20.0,10,0,1
+China,Race,Alexander Albon,Williams,10.0,7.0,11,6,0
+China,Race,Yuki Tsunoda,Racing Bulls,9.0,16.0,12,0,0
+China,Race,Nico Hulkenberg,Kick Sauber,12.0,15.0,13,0,0
+China,Race,Lance Stroll,Aston Martin,14.0,9.0,14,2,0
+China,Race,Esteban Ocon,Haas,11.0,5.0,15,10,0
+China,Race,Pierre Gasly,Alpine,16.0,20.0,16,0,0
+China,Race,Jack Doohan,Alpine,18.0,13.0,17,0,0
+China,Race,Gabriel Bortoleto,Kick Sauber,19.0,14.0,18,0,0
+China,Race,Oliver Bearman,Haas,17.0,8.0,19,4,0
+China,Race,Liam Lawson,Red Bull Racing,20.0,12.0,20,0,0
+China,Sprint,Max Verstappen,Red Bull Racing,2.0,3.0,1,6,8
+China,Sprint,Lewis Hamilton,Ferrari,1.0,1.0,2,8,7
+China,Sprint,Charles Leclerc,Ferrari,4.0,5.0,3,4,6
+China,Sprint,Oscar Piastri,McLaren,3.0,2.0,4,7,5
+China,Sprint,George Russell,Mercedes,5.0,4.0,5,5,4
+China,Sprint,Lando Norris,McLaren,6.0,8.0,6,1,3
+China,Sprint,Kimi Antonelli,Mercedes,7.0,7.0,7,2,2
+China,Sprint,Fernando Alonso,Aston Martin,11.0,10.0,8,0,1
+China,Sprint,Alexander Albon,Williams,9.0,11.0,9,0,0
+China,Sprint,Carlos Sainz,Williams,13.0,17.0,10,0,0
+China,Sprint,Yuki Tsunoda,Racing Bulls,8.0,6.0,11,3,0
+China,Sprint,Lance Stroll,Aston Martin,10.0,9.0,12,0,0
+China,Sprint,Oliver Bearman,Haas,12.0,15.0,13,0,0
+China,Sprint,Isack Hadjar,Racing Bulls,15.0,13.0,14,0,0
+China,Sprint,Jack Doohan,Alpine,16.0,20.0,15,0,0
+China,Sprint,Gabriel Bortoleto,Kick Sauber,14.0,18.0,16,0,0
+China,Sprint,Liam Lawson,Red Bull Racing,19.0,14.0,17,0,0
+China,Sprint,Pierre Gasly,Alpine,17.0,12.0,18,0,0
+China,Sprint,Esteban Ocon,Haas,18.0,16.0,19,0,0
+China,Sprint,Nico Hulkenberg,Kick Sauber,20.0,19.0,20,0,0
+China,Sprint Quali,Max Verstappen,Red Bull Racing,-1.0,2.0,1,0,0
+China,Sprint Quali,George Russell,Mercedes,-1.0,5.0,2,0,0
+China,Sprint Quali,Lando Norris,McLaren,-1.0,6.0,3,0,0
+China,Sprint Quali,Charles Leclerc,Ferrari,-1.0,4.0,4,0,0
+China,Sprint Quali,Kimi Antonelli,Mercedes,-1.0,7.0,5,0,0
+China,Sprint Quali,Lewis Hamilton,Ferrari,-1.0,1.0,6,0,0
+China,Sprint Quali,Oscar Piastri,McLaren,-1.0,3.0,7,0,0
+China,Sprint Quali,Fernando Alonso,Aston Martin,-1.0,11.0,8,0,0
+China,Sprint Quali,Isack Hadjar,Racing Bulls,-1.0,15.0,9,0,0
+China,Sprint Quali,Carlos Sainz,Williams,-1.0,13.0,10,0,0
+China,Sprint Quali,Yuki Tsunoda,Racing Bulls,-1.0,8.0,11,0,0
+China,Sprint Quali,Alexander Albon,Williams,-1.0,9.0,12,0,0
+China,Sprint Quali,Liam Lawson,Red Bull Racing,-1.0,20.0,13,0,0
+China,Sprint Quali,Pierre Gasly,Alpine,-1.0,17.0,14,0,0
+China,Sprint Quali,Lance Stroll,Aston Martin,-1.0,10.0,15,0,0
+China,Sprint Quali,Esteban Ocon,Haas,-1.0,18.0,16,0,0
+China,Sprint Quali,Oliver Bearman,Haas,-1.0,12.0,17,0,0
+China,Sprint Quali,Gabriel Bortoleto,Kick Sauber,-1.0,14.0,18,0,0
+China,Sprint Quali,Nico Hulkenberg,Kick Sauber,-1.0,19.0,19,0,0
+China,Sprint Quali,Jack Doohan,Alpine,-1.0,16.0,20,0,0
+Emilia-Romagna,Quali,Charles Leclerc,Ferrari,-1.0,11.0,1,0,0
+Emilia-Romagna,Quali,Max Verstappen,Red Bull Racing,-1.0,2.0,2,0,0
+Emilia-Romagna,Quali,Oscar Piastri,McLaren,-1.0,1.0,3,0,0
+Emilia-Romagna,Quali,George Russell,Mercedes,-1.0,3.0,4,0,0
+Emilia-Romagna,Quali,Kimi Antonelli,Mercedes,-1.0,13.0,5,0,0
+Emilia-Romagna,Quali,Lando Norris,McLaren,-1.0,4.0,6,0,0
+Emilia-Romagna,Quali,Lewis Hamilton,Ferrari,-1.0,12.0,7,0,0
+Emilia-Romagna,Quali,Pierre Gasly,Alpine,-1.0,10.0,8,0,0
+Emilia-Romagna,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,20.0,9,0,0
+Emilia-Romagna,Quali,Fernando Alonso,Aston Martin,-1.0,5.0,10,0,0
+Emilia-Romagna,Quali,Carlos Sainz,Williams,-1.0,6.0,11,0,0
+Emilia-Romagna,Quali,Franco Colapinto,Alpine,-1.0,15.0,12,0,0
+Emilia-Romagna,Quali,Esteban Ocon,Haas,-1.0,18.0,13,0,0
+Emilia-Romagna,Quali,Liam Lawson,Racing Bulls,-1.0,16.0,14,0,0
+Emilia-Romagna,Quali,Isack Hadjar,Racing Bulls,-1.0,9.0,15,0,0
+Emilia-Romagna,Quali,Nico Hulkenberg,Kick Sauber,-1.0,17.0,16,0,0
+Emilia-Romagna,Quali,Lance Stroll,Aston Martin,-1.0,8.0,17,0,0
+Emilia-Romagna,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,14.0,18,0,0
+Emilia-Romagna,Quali,Oliver Bearman,Haas,-1.0,19.0,19,0,0
+Emilia-Romagna,Quali,Alexander Albon,Williams,-1.0,7.0,20,0,0
+Emilia-Romagna,Race,Max Verstappen,Red Bull Racing,2.0,1.0,1,25,25
+Emilia-Romagna,Race,Oscar Piastri,McLaren,1.0,3.0,2,15,18
+Emilia-Romagna,Race,George Russell,Mercedes,3.0,7.0,3,6,15
+Emilia-Romagna,Race,Lando Norris,McLaren,4.0,2.0,4,18,12
+Emilia-Romagna,Race,Fernando Alonso,Aston Martin,5.0,11.0,5,0,10
+Emilia-Romagna,Race,Charles Leclerc,Ferrari,11.0,6.0,6,8,8
+Emilia-Romagna,Race,Lewis Hamilton,Ferrari,12.0,4.0,7,12,6
+Emilia-Romagna,Race,Carlos Sainz,Williams,6.0,8.0,8,4,4
+Emilia-Romagna,Race,Isack Hadjar,Racing Bulls,9.0,9.0,9,2,2
+Emilia-Romagna,Race,Lance Stroll,Aston Martin,8.0,15.0,10,0,1
+Emilia-Romagna,Race,Kimi Antonelli,Mercedes,13.0,20.0,11,0,0
+Emilia-Romagna,Race,Alexander Albon,Williams,7.0,5.0,12,10,0
+Emilia-Romagna,Race,Pierre Gasly,Alpine,10.0,13.0,13,0,0
+Emilia-Romagna,Race,Franco Colapinto,Alpine,16.0,16.0,14,0,0
+Emilia-Romagna,Race,Gabriel Bortoleto,Kick Sauber,14.0,18.0,15,0,0
+Emilia-Romagna,Race,Esteban Ocon,Haas,18.0,20.0,16,0,0
+Emilia-Romagna,Race,Oliver Bearman,Haas,19.0,17.0,17,0,0
+Emilia-Romagna,Race,Nico Hulkenberg,Kick Sauber,17.0,12.0,18,0,0
+Emilia-Romagna,Race,Liam Lawson,Racing Bulls,15.0,14.0,19,0,0
+Emilia-Romagna,Race,Yuki Tsunoda,Red Bull Racing,20.0,10.0,20,1,0
+Great Britain,Quali,Max Verstappen,Red Bull Racing,-1.0,1.0,1,0,0
+Great Britain,Quali,Lando Norris,McLaren,-1.0,3.0,2,0,0
+Great Britain,Quali,Oscar Piastri,McLaren,-1.0,2.0,3,0,0
+Great Britain,Quali,George Russell,Mercedes,-1.0,4.0,4,0,0
+Great Britain,Quali,Charles Leclerc,Ferrari,-1.0,6.0,5,0,0
+Great Britain,Quali,Lewis Hamilton,Ferrari,-1.0,5.0,6,0,0
+Great Britain,Quali,Kimi Antonelli,Mercedes,-1.0,7.0,7,0,0
+Great Britain,Quali,Fernando Alonso,Aston Martin,-1.0,9.0,8,0,0
+Great Britain,Quali,Franco Colapinto,Alpine,-1.0,20.0,9,0,0
+Great Britain,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,12.0,10,0,0
+Great Britain,Quali,Liam Lawson,Racing Bulls,-1.0,16.0,11,0,0
+Great Britain,Quali,Oliver Bearman,Haas,-1.0,8.0,12,0,0
+Great Britain,Quali,Isack Hadjar,Racing Bulls,-1.0,13.0,13,0,0
+Great Britain,Quali,Alexander Albon,Williams,-1.0,14.0,14,0,0
+Great Britain,Quali,Pierre Gasly,Alpine,-1.0,10.0,15,0,0
+Great Britain,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,17.0,16,0,0
+Great Britain,Quali,Nico Hulkenberg,Kick Sauber,-1.0,19.0,17,0,0
+Great Britain,Quali,Esteban Ocon,Haas,-1.0,15.0,18,0,0
+Great Britain,Quali,Lance Stroll,Aston Martin,-1.0,18.0,19,0,0
+Great Britain,Quali,Carlos Sainz,Williams,-1.0,11.0,20,0,0
+Great Britain,Race,Oscar Piastri,McLaren,2.0,2.0,1,18,25
+Great Britain,Race,Max Verstappen,Red Bull Racing,1.0,5.0,2,10,18
+Great Britain,Race,George Russell,Mercedes,4.0,10.0,3,1,15
+Great Britain,Race,Lando Norris,McLaren,3.0,1.0,4,25,12
+Great Britain,Race,Charles Leclerc,Ferrari,6.0,14.0,5,0,10
+Great Britain,Race,Lewis Hamilton,Ferrari,5.0,4.0,6,12,8
+Great Britain,Race,Fernando Alonso,Aston Martin,7.0,9.0,7,2,6
+Great Britain,Race,Kimi Antonelli,Mercedes,10.0,20.0,8,0,4
+Great Britain,Race,Carlos Sainz,Williams,9.0,12.0,9,0,2
+Great Britain,Race,Pierre Gasly,Alpine,8.0,6.0,10,8,1
+Great Britain,Race,Yuki Tsunoda,Red Bull Racing,11.0,15.0,11,0,0
+Great Britain,Race,Isack Hadjar,Racing Bulls,12.0,20.0,12,0,0
+Great Britain,Race,Nico Hulkenberg,Kick Sauber,19.0,3.0,13,15,0
+Great Britain,Race,Lance Stroll,Aston Martin,17.0,7.0,14,6,0
+Great Britain,Race,Franco Colapinto,Alpine,20.0,20.0,15,0,0
+Great Britain,Race,Liam Lawson,Racing Bulls,15.0,20.0,16,0,0
+Great Britain,Race,Alexander Albon,Williams,13.0,8.0,17,4,0
+Great Britain,Race,Gabriel Bortoleto,Kick Sauber,16.0,20.0,18,0,0
+Great Britain,Race,Esteban Ocon,Haas,14.0,13.0,19,0,0
+Great Britain,Race,Oliver Bearman,Haas,18.0,11.0,20,0,0
+Hungary,Quali,Max Verstappen,Red Bull Racing,-1.0,8.0,1,0,0
+Hungary,Quali,Charles Leclerc,Ferrari,-1.0,1.0,2,0,0
+Hungary,Quali,Lando Norris,McLaren,-1.0,3.0,3,0,0
+Hungary,Quali,Oscar Piastri,McLaren,-1.0,2.0,4,0,0
+Hungary,Quali,George Russell,Mercedes,-1.0,4.0,5,0,0
+Hungary,Quali,Lewis Hamilton,Ferrari,-1.0,12.0,6,0,0
+Hungary,Quali,Fernando Alonso,Aston Martin,-1.0,5.0,7,0,0
+Hungary,Quali,Kimi Antonelli,Mercedes,-1.0,15.0,8,0,0
+Hungary,Quali,Oliver Bearman,Haas,-1.0,11.0,9,0,0
+Hungary,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,16.0,10,0,0
+Hungary,Quali,Liam Lawson,Racing Bulls,-1.0,9.0,11,0,0
+Hungary,Quali,Franco Colapinto,Alpine,-1.0,14.0,12,0,0
+Hungary,Quali,Isack Hadjar,Racing Bulls,-1.0,10.0,13,0,0
+Hungary,Quali,Pierre Gasly,Alpine,-1.0,17.0,14,0,0
+Hungary,Quali,Alexander Albon,Williams,-1.0,20.0,15,0,0
+Hungary,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,7.0,16,0,0
+Hungary,Quali,Esteban Ocon,Haas,-1.0,18.0,17,0,0
+Hungary,Quali,Carlos Sainz,Williams,-1.0,13.0,18,0,0
+Hungary,Quali,Nico Hulkenberg,Kick Sauber,-1.0,19.0,19,0,0
+Hungary,Quali,Lance Stroll,Aston Martin,-1.0,6.0,20,0,0
+Hungary,Race,Oscar Piastri,McLaren,2.0,2.0,1,18,25
+Hungary,Race,Lando Norris,McLaren,3.0,1.0,2,25,18
+Hungary,Race,Charles Leclerc,Ferrari,1.0,4.0,3,12,15
+Hungary,Race,George Russell,Mercedes,4.0,3.0,4,15,12
+Hungary,Race,Max Verstappen,Red Bull Racing,8.0,9.0,5,2,10
+Hungary,Race,Lewis Hamilton,Ferrari,12.0,12.0,6,0,8
+Hungary,Race,Fernando Alonso,Aston Martin,5.0,5.0,7,10,6
+Hungary,Race,Lance Stroll,Aston Martin,6.0,7.0,8,6,4
+Hungary,Race,Liam Lawson,Racing Bulls,9.0,8.0,9,4,2
+Hungary,Race,Gabriel Bortoleto,Kick Sauber,7.0,6.0,10,8,1
+Hungary,Race,Oliver Bearman,Haas,11.0,20.0,11,0,0
+Hungary,Race,Isack Hadjar,Racing Bulls,10.0,11.0,12,0,0
+Hungary,Race,Franco Colapinto,Alpine,14.0,18.0,13,0,0
+Hungary,Race,Carlos Sainz,Williams,13.0,14.0,14,0,0
+Hungary,Race,Nico Hulkenberg,Kick Sauber,18.0,13.0,15,0,0
+Hungary,Race,Alexander Albon,Williams,19.0,15.0,16,0,0
+Hungary,Race,Pierre Gasly,Alpine,16.0,19.0,17,0,0
+Hungary,Race,Yuki Tsunoda,Red Bull Racing,20.0,17.0,18,0,0
+Hungary,Race,Kimi Antonelli,Mercedes,15.0,10.0,19,1,0
+Hungary,Race,Esteban Ocon,Haas,17.0,16.0,20,0,0
+Italy,Quali,Charles Leclerc,Ferrari,-1.0,4.0,1,0,0
+Italy,Quali,Lando Norris,McLaren,-1.0,2.0,2,0,0
+Italy,Quali,Max Verstappen,Red Bull Racing,-1.0,1.0,3,0,0
+Italy,Quali,Oscar Piastri,McLaren,-1.0,3.0,4,0,0
+Italy,Quali,George Russell,Mercedes,-1.0,6.0,5,0,0
+Italy,Quali,Liam Lawson,Racing Bulls,-1.0,20.0,6,0,0
+Italy,Quali,Isack Hadjar,Racing Bulls,-1.0,16.0,7,0,0
+Italy,Quali,Lewis Hamilton,Ferrari,-1.0,5.0,8,0,0
+Italy,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,8.0,9,0,0
+Italy,Quali,Fernando Alonso,Aston Martin,-1.0,9.0,10,0,0
+Italy,Quali,Kimi Antonelli,Mercedes,-1.0,7.0,11,0,0
+Italy,Quali,Franco Colapinto,Alpine,-1.0,18.0,12,0,0
+Italy,Quali,Oliver Bearman,Haas,-1.0,11.0,13,0,0
+Italy,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,10.0,14,0,0
+Italy,Quali,Carlos Sainz,Williams,-1.0,13.0,15,0,0
+Italy,Quali,Alexander Albon,Williams,-1.0,14.0,16,0,0
+Italy,Quali,Pierre Gasly,Alpine,-1.0,19.0,17,0,0
+Italy,Quali,Esteban Ocon,Haas,-1.0,15.0,18,0,0
+Italy,Quali,Nico Hulkenberg,Kick Sauber,-1.0,12.0,19,0,0
+Italy,Quali,Lance Stroll,Aston Martin,-1.0,17.0,20,0,0
+Italy,Race,Max Verstappen,Red Bull Racing,1.0,1.0,1,25,25
+Italy,Race,Oscar Piastri,McLaren,3.0,3.0,2,15,18
+Italy,Race,Lando Norris,McLaren,2.0,2.0,3,18,15
+Italy,Race,George Russell,Mercedes,5.0,5.0,4,10,12
+Italy,Race,Charles Leclerc,Ferrari,4.0,4.0,5,12,10
+Italy,Race,Kimi Antonelli,Mercedes,6.0,9.0,6,2,8
+Italy,Race,Gabriel Bortoleto,Kick Sauber,7.0,8.0,7,4,6
+Italy,Race,Fernando Alonso,Aston Martin,8.0,20.0,8,0,4
+Italy,Race,Lewis Hamilton,Ferrari,10.0,6.0,9,8,2
+Italy,Race,Alexander Albon,Williams,14.0,7.0,10,6,1
+Italy,Race,Yuki Tsunoda,Red Bull Racing,9.0,13.0,11,0,0
+Italy,Race,Oliver Bearman,Haas,11.0,12.0,12,0,0
+Italy,Race,Nico Hulkenberg,Kick Sauber,12.0,20.0,13,0,0
+Italy,Race,Carlos Sainz,Williams,13.0,11.0,14,0,0
+Italy,Race,Lance Stroll,Aston Martin,16.0,18.0,15,0,0
+Italy,Race,Liam Lawson,Racing Bulls,18.0,14.0,16,0,0
+Italy,Race,Franco Colapinto,Alpine,17.0,17.0,17,0,0
+Italy,Race,Esteban Ocon,Haas,15.0,15.0,18,0,0
+Italy,Race,Isack Hadjar,Racing Bulls,19.0,10.0,19,1,0
+Italy,Race,Pierre Gasly,Alpine,20.0,16.0,20,0,0
+Japan,Quali,Max Verstappen,Red Bull Racing,-1.0,1.0,1,0,0
+Japan,Quali,Lando Norris,McLaren,-1.0,2.0,2,0,0
+Japan,Quali,Oscar Piastri,McLaren,-1.0,3.0,3,0,0
+Japan,Quali,George Russell,Mercedes,-1.0,5.0,4,0,0
+Japan,Quali,Charles Leclerc,Ferrari,-1.0,4.0,5,0,0
+Japan,Quali,Lewis Hamilton,Ferrari,-1.0,8.0,6,0,0
+Japan,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,15.0,7,0,0
+Japan,Quali,Fernando Alonso,Aston Martin,-1.0,13.0,8,0,0
+Japan,Quali,Isack Hadjar,Racing Bulls,-1.0,7.0,9,0,0
+Japan,Quali,Carlos Sainz,Williams,-1.0,12.0,10,0,0
+Japan,Quali,Kimi Antonelli,Mercedes,-1.0,6.0,11,0,0
+Japan,Quali,Jack Doohan,Alpine,-1.0,19.0,12,0,0
+Japan,Quali,Pierre Gasly,Alpine,-1.0,11.0,13,0,0
+Japan,Quali,Oliver Bearman,Haas,-1.0,10.0,14,0,0
+Japan,Quali,Liam Lawson,Racing Bulls,-1.0,14.0,15,0,0
+Japan,Quali,Esteban Ocon,Haas,-1.0,18.0,16,0,0
+Japan,Quali,Alexander Albon,Williams,-1.0,9.0,17,0,0
+Japan,Quali,Lance Stroll,Aston Martin,-1.0,20.0,18,0,0
+Japan,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,17.0,19,0,0
+Japan,Quali,Nico Hulkenberg,Kick Sauber,-1.0,16.0,20,0,0
+Japan,Race,Max Verstappen,Red Bull Racing,1.0,1.0,1,25,25
+Japan,Race,Lando Norris,McLaren,2.0,2.0,2,18,18
+Japan,Race,Oscar Piastri,McLaren,3.0,3.0,3,15,15
+Japan,Race,George Russell,Mercedes,5.0,5.0,4,10,12
+Japan,Race,Charles Leclerc,Ferrari,4.0,4.0,5,12,10
+Japan,Race,Kimi Antonelli,Mercedes,6.0,6.0,6,8,8
+Japan,Race,Lewis Hamilton,Ferrari,8.0,7.0,7,6,6
+Japan,Race,Isack Hadjar,Racing Bulls,7.0,8.0,8,4,4
+Japan,Race,Fernando Alonso,Aston Martin,12.0,11.0,9,0,2
+Japan,Race,Alexander Albon,Williams,9.0,9.0,10,2,1
+Japan,Race,Esteban Ocon,Haas,18.0,18.0,11,0,0
+Japan,Race,Oliver Bearman,Haas,10.0,10.0,12,1,0
+Japan,Race,Pierre Gasly,Alpine,11.0,13.0,13,0,0
+Japan,Race,Liam Lawson,Racing Bulls,13.0,17.0,14,0,0
+Japan,Race,Yuki Tsunoda,Red Bull Racing,14.0,12.0,15,0,0
+Japan,Race,Jack Doohan,Alpine,19.0,15.0,16,0,0
+Japan,Race,Gabriel Bortoleto,Kick Sauber,17.0,19.0,17,0,0
+Japan,Race,Carlos Sainz,Williams,15.0,14.0,18,0,0
+Japan,Race,Nico Hulkenberg,Kick Sauber,16.0,16.0,19,0,0
+Japan,Race,Lance Stroll,Aston Martin,20.0,20.0,20,0,0
+Las Vegas,Quali,Charles Leclerc,Ferrari,-1.0,9.0,1,0,0
+Las Vegas,Quali,George Russell,Mercedes,-1.0,4.0,2,0,0
+Las Vegas,Quali,Lando Norris,McLaren,-1.0,1.0,3,0,0
+Las Vegas,Quali,Max Verstappen,Red Bull Racing,-1.0,2.0,4,0,0
+Las Vegas,Quali,Lewis Hamilton,Ferrari,-1.0,20.0,5,0,0
+Las Vegas,Quali,Oscar Piastri,McLaren,-1.0,5.0,6,0,0
+Las Vegas,Quali,Kimi Antonelli,Mercedes,-1.0,17.0,7,0,0
+Las Vegas,Quali,Oliver Bearman,Haas,-1.0,14.0,8,0,0
+Las Vegas,Quali,Fernando Alonso,Aston Martin,-1.0,7.0,9,0,0
+Las Vegas,Quali,Carlos Sainz,Williams,-1.0,3.0,10,0,0
+Las Vegas,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,19.0,11,0,0
+Las Vegas,Quali,Pierre Gasly,Alpine,-1.0,10.0,12,0,0
+Las Vegas,Quali,Isack Hadjar,Racing Bulls,-1.0,8.0,13,0,0
+Las Vegas,Quali,Nico Hulkenberg,Kick Sauber,-1.0,11.0,14,0,0
+Las Vegas,Quali,Liam Lawson,Racing Bulls,-1.0,6.0,15,0,0
+Las Vegas,Quali,Franco Colapinto,Alpine,-1.0,15.0,16,0,0
+Las Vegas,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,18.0,17,0,0
+Las Vegas,Quali,Esteban Ocon,Haas,-1.0,13.0,18,0,0
+Las Vegas,Quali,Alexander Albon,Williams,-1.0,16.0,19,0,0
+Las Vegas,Quali,Lance Stroll,Aston Martin,-1.0,12.0,20,0,0
+Las Vegas,Race,Max Verstappen,Red Bull Racing,2.0,1.0,1,25,25
+Las Vegas,Race,Lando Norris,McLaren,1.0,20.0,2,0,18
+Las Vegas,Race,George Russell,Mercedes,4.0,2.0,3,18,15
+Las Vegas,Race,Oscar Piastri,McLaren,5.0,20.0,4,0,12
+Las Vegas,Race,Charles Leclerc,Ferrari,9.0,4.0,5,12,10
+Las Vegas,Race,Liam Lawson,Racing Bulls,6.0,14.0,6,0,8
+Las Vegas,Race,Carlos Sainz,Williams,3.0,5.0,7,10,6
+Las Vegas,Race,Fernando Alonso,Aston Martin,7.0,11.0,8,0,4
+Las Vegas,Race,Isack Hadjar,Racing Bulls,8.0,6.0,9,8,2
+Las Vegas,Race,Pierre Gasly,Alpine,10.0,13.0,10,0,1
+Las Vegas,Race,Lance Stroll,Aston Martin,12.0,20.0,11,0,0
+Las Vegas,Race,Kimi Antonelli,Mercedes,17.0,3.0,12,15,0
+Las Vegas,Race,Nico Hulkenberg,Kick Sauber,11.0,7.0,13,6,0
+Las Vegas,Race,Oliver Bearman,Haas,14.0,10.0,14,1,0
+Las Vegas,Race,Esteban Ocon,Haas,13.0,9.0,15,2,0
+Las Vegas,Race,Franco Colapinto,Alpine,15.0,15.0,16,0,0
+Las Vegas,Race,Lewis Hamilton,Ferrari,19.0,8.0,17,4,0
+Las Vegas,Race,Alexander Albon,Williams,16.0,20.0,18,0,0
+Las Vegas,Race,Gabriel Bortoleto,Kick Sauber,18.0,20.0,19,0,0
+Las Vegas,Race,Yuki Tsunoda,Red Bull Racing,20.0,12.0,20,0,0
+Mexico,Quali,Max Verstappen,Red Bull Racing,-1.0,5.0,1,0,0
+Mexico,Quali,Charles Leclerc,Ferrari,-1.0,2.0,2,0,0
+Mexico,Quali,George Russell,Mercedes,-1.0,4.0,3,0,0
+Mexico,Quali,Lando Norris,McLaren,-1.0,1.0,4,0,0
+Mexico,Quali,Lewis Hamilton,Ferrari,-1.0,3.0,5,0,0
+Mexico,Quali,Oscar Piastri,McLaren,-1.0,8.0,6,0,0
+Mexico,Quali,Kimi Antonelli,Mercedes,-1.0,6.0,7,0,0
+Mexico,Quali,Liam Lawson,Racing Bulls,-1.0,15.0,8,0,0
+Mexico,Quali,Fernando Alonso,Aston Martin,-1.0,14.0,9,0,0
+Mexico,Quali,Oliver Bearman,Haas,-1.0,10.0,10,0,0
+Mexico,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,11.0,11,0,0
+Mexico,Quali,Franco Colapinto,Alpine,-1.0,20.0,12,0,0
+Mexico,Quali,Carlos Sainz,Williams,-1.0,7.0,13,0,0
+Mexico,Quali,Pierre Gasly,Alpine,-1.0,18.0,14,0,0
+Mexico,Quali,Nico Hulkenberg,Kick Sauber,-1.0,13.0,15,0,0
+Mexico,Quali,Isack Hadjar,Racing Bulls,-1.0,9.0,16,0,0
+Mexico,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,16.0,17,0,0
+Mexico,Quali,Lance Stroll,Aston Martin,-1.0,19.0,18,0,0
+Mexico,Quali,Esteban Ocon,Haas,-1.0,12.0,19,0,0
+Mexico,Quali,Alexander Albon,Williams,-1.0,17.0,20,0,0
+Mexico,Race,Lando Norris,McLaren,1.0,1.0,1,25,25
+Mexico,Race,Charles Leclerc,Ferrari,2.0,2.0,2,18,18
+Mexico,Race,George Russell,Mercedes,4.0,7.0,3,6,15
+Mexico,Race,Max Verstappen,Red Bull Racing,5.0,3.0,4,15,12
+Mexico,Race,Lewis Hamilton,Ferrari,3.0,8.0,5,4,10
+Mexico,Race,Kimi Antonelli,Mercedes,6.0,6.0,6,8,8
+Mexico,Race,Oscar Piastri,McLaren,7.0,5.0,7,10,6
+Mexico,Race,Yuki Tsunoda,Red Bull Racing,10.0,11.0,8,0,4
+Mexico,Race,Isack Hadjar,Racing Bulls,8.0,13.0,9,0,2
+Mexico,Race,Oliver Bearman,Haas,9.0,4.0,10,12,1
+Mexico,Race,Esteban Ocon,Haas,11.0,9.0,11,2,0
+Mexico,Race,Carlos Sainz,Williams,12.0,17.0,12,0,0
+Mexico,Race,Nico Hulkenberg,Kick Sauber,13.0,20.0,13,0,0
+Mexico,Race,Fernando Alonso,Aston Martin,14.0,20.0,14,0,0
+Mexico,Race,Liam Lawson,Racing Bulls,15.0,20.0,15,0,0
+Mexico,Race,Pierre Gasly,Alpine,18.0,15.0,16,0,0
+Mexico,Race,Franco Colapinto,Alpine,20.0,16.0,17,0,0
+Mexico,Race,Lance Stroll,Aston Martin,19.0,14.0,18,0,0
+Mexico,Race,Alexander Albon,Williams,17.0,12.0,19,0,0
+Mexico,Race,Gabriel Bortoleto,Kick Sauber,16.0,10.0,20,1,0
+Miami,Quali,Max Verstappen,Red Bull Racing,-1.0,1.0,1,0,0
+Miami,Quali,Charles Leclerc,Ferrari,-1.0,8.0,2,0,0
+Miami,Quali,George Russell,Mercedes,-1.0,5.0,3,0,0
+Miami,Quali,Oscar Piastri,McLaren,-1.0,4.0,4,0,0
+Miami,Quali,Lando Norris,McLaren,-1.0,2.0,5,0,0
+Miami,Quali,Kimi Antonelli,Mercedes,-1.0,3.0,6,0,0
+Miami,Quali,Lewis Hamilton,Ferrari,-1.0,12.0,7,0,0
+Miami,Quali,Pierre Gasly,Alpine,-1.0,18.0,8,0,0
+Miami,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,10.0,9,0,0
+Miami,Quali,Carlos Sainz,Williams,-1.0,6.0,10,0,0
+Miami,Quali,Fernando Alonso,Aston Martin,-1.0,17.0,11,0,0
+Miami,Quali,Oliver Bearman,Haas,-1.0,20.0,12,0,0
+Miami,Quali,Liam Lawson,Racing Bulls,-1.0,15.0,13,0,0
+Miami,Quali,Isack Hadjar,Racing Bulls,-1.0,11.0,14,0,0
+Miami,Quali,Jack Doohan,Alpine,-1.0,14.0,15,0,0
+Miami,Quali,Alexander Albon,Williams,-1.0,7.0,16,0,0
+Miami,Quali,Nico Hulkenberg,Kick Sauber,-1.0,16.0,17,0,0
+Miami,Quali,Esteban Ocon,Haas,-1.0,9.0,18,0,0
+Miami,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,13.0,19,0,0
+Miami,Quali,Lance Stroll,Aston Martin,-1.0,19.0,20,0,0
+Miami,Race,Max Verstappen,Red Bull Racing,1.0,4.0,1,12,25
+Miami,Race,Lando Norris,McLaren,2.0,2.0,2,18,18
+Miami,Race,Kimi Antonelli,Mercedes,3.0,6.0,3,8,15
+Miami,Race,Oscar Piastri,McLaren,4.0,1.0,4,25,12
+Miami,Race,George Russell,Mercedes,5.0,3.0,5,15,10
+Miami,Race,Charles Leclerc,Ferrari,8.0,7.0,6,6,8
+Miami,Race,Lewis Hamilton,Ferrari,12.0,8.0,7,4,6
+Miami,Race,Carlos Sainz,Williams,6.0,9.0,8,2,4
+Miami,Race,Yuki Tsunoda,Red Bull Racing,10.0,10.0,9,1,2
+Miami,Race,Isack Hadjar,Racing Bulls,11.0,11.0,10,0,1
+Miami,Race,Esteban Ocon,Haas,9.0,12.0,11,0,0
+Miami,Race,Alexander Albon,Williams,7.0,5.0,12,10,0
+Miami,Race,Jack Doohan,Alpine,14.0,20.0,13,0,0
+Miami,Race,Fernando Alonso,Aston Martin,17.0,15.0,14,0,0
+Miami,Race,Gabriel Bortoleto,Kick Sauber,13.0,20.0,15,0,0
+Miami,Race,Lance Stroll,Aston Martin,18.0,16.0,16,0,0
+Miami,Race,Liam Lawson,Racing Bulls,15.0,20.0,17,0,0
+Miami,Race,Pierre Gasly,Alpine,20.0,13.0,18,0,0
+Miami,Race,Nico Hulkenberg,Kick Sauber,16.0,14.0,19,0,0
+Miami,Race,Oliver Bearman,Haas,19.0,20.0,20,0,0
+Miami,Sprint,Oscar Piastri,McLaren,2.0,2.0,1,7,8
+Miami,Sprint,Kimi Antonelli,Mercedes,1.0,7.0,2,2,7
+Miami,Sprint,Max Verstappen,Red Bull Racing,4.0,17.0,3,0,6
+Miami,Sprint,Lando Norris,McLaren,3.0,1.0,4,8,5
+Miami,Sprint,George Russell,Mercedes,5.0,4.0,5,5,4
+Miami,Sprint,Charles Leclerc,Ferrari,6.0,20.0,6,0,3
+Miami,Sprint,Lewis Hamilton,Ferrari,7.0,3.0,7,6,2
+Miami,Sprint,Fernando Alonso,Aston Martin,10.0,20.0,8,0,1
+Miami,Sprint,Alexander Albon,Williams,8.0,11.0,9,0,0
+Miami,Sprint,Isack Hadjar,Racing Bulls,9.0,10.0,10,0,0
+Miami,Sprint,Pierre Gasly,Alpine,13.0,8.0,11,1,0
+Miami,Sprint,Nico Hulkenberg,Kick Sauber,11.0,9.0,12,0,0
+Miami,Sprint,Esteban Ocon,Haas,12.0,12.0,13,0,0
+Miami,Sprint,Carlos Sainz,Williams,15.0,20.0,14,0,0
+Miami,Sprint,Jack Doohan,Alpine,17.0,16.0,15,0,0
+Miami,Sprint,Lance Stroll,Aston Martin,16.0,5.0,16,4,0
+Miami,Sprint,Yuki Tsunoda,Red Bull Racing,20.0,6.0,17,3,0
+Miami,Sprint,Liam Lawson,Racing Bulls,14.0,13.0,18,0,0
+Miami,Sprint,Gabriel Bortoleto,Kick Sauber,18.0,15.0,19,0,0
+Miami,Sprint,Oliver Bearman,Haas,19.0,14.0,20,0,0
+Miami,Sprint Quali,Max Verstappen,Red Bull Racing,-1.0,4.0,1,0,0
+Miami,Sprint Quali,George Russell,Mercedes,-1.0,5.0,2,0,0
+Miami,Sprint Quali,Lando Norris,McLaren,-1.0,3.0,3,0,0
+Miami,Sprint Quali,Charles Leclerc,Ferrari,-1.0,6.0,4,0,0
+Miami,Sprint Quali,Kimi Antonelli,Mercedes,-1.0,1.0,5,0,0
+Miami,Sprint Quali,Oscar Piastri,McLaren,-1.0,2.0,6,0,0
+Miami,Sprint Quali,Lewis Hamilton,Ferrari,-1.0,7.0,7,0,0
+Miami,Sprint Quali,Fernando Alonso,Aston Martin,-1.0,10.0,8,0,0
+Miami,Sprint Quali,Isack Hadjar,Racing Bulls,-1.0,9.0,9,0,0
+Miami,Sprint Quali,Yuki Tsunoda,Red Bull Racing,-1.0,18.0,10,0,0
+Miami,Sprint Quali,Alexander Albon,Williams,-1.0,8.0,11,0,0
+Miami,Sprint Quali,Carlos Sainz,Williams,-1.0,15.0,12,0,0
+Miami,Sprint Quali,Lance Stroll,Aston Martin,-1.0,16.0,13,0,0
+Miami,Sprint Quali,Pierre Gasly,Alpine,-1.0,13.0,14,0,0
+Miami,Sprint Quali,Esteban Ocon,Haas,-1.0,12.0,15,0,0
+Miami,Sprint Quali,Liam Lawson,Racing Bulls,-1.0,14.0,16,0,0
+Miami,Sprint Quali,Nico Hulkenberg,Kick Sauber,-1.0,11.0,17,0,0
+Miami,Sprint Quali,Oliver Bearman,Haas,-1.0,20.0,18,0,0
+Miami,Sprint Quali,Gabriel Bortoleto,Kick Sauber,-1.0,19.0,19,0,0
+Miami,Sprint Quali,Jack Doohan,Alpine,-1.0,17.0,20,0,0
+Monaco,Quali,Max Verstappen,Red Bull Racing,-1.0,5.0,1,0,0
+Monaco,Quali,Oscar Piastri,McLaren,-1.0,3.0,2,0,0
+Monaco,Quali,George Russell,Mercedes,-1.0,14.0,3,0,0
+Monaco,Quali,Lando Norris,McLaren,-1.0,1.0,4,0,0
+Monaco,Quali,Charles Leclerc,Ferrari,-1.0,2.0,5,0,0
+Monaco,Quali,Kimi Antonelli,Mercedes,-1.0,15.0,6,0,0
+Monaco,Quali,Lewis Hamilton,Ferrari,-1.0,4.0,7,0,0
+Monaco,Quali,Carlos Sainz,Williams,-1.0,11.0,8,0,0
+Monaco,Quali,Fernando Alonso,Aston Martin,-1.0,7.0,9,0,0
+Monaco,Quali,Pierre Gasly,Alpine,-1.0,18.0,10,0,0
+Monaco,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,12.0,11,0,0
+Monaco,Quali,Franco Colapinto,Alpine,-1.0,20.0,12,0,0
+Monaco,Quali,Liam Lawson,Racing Bulls,-1.0,9.0,13,0,0
+Monaco,Quali,Isack Hadjar,Racing Bulls,-1.0,6.0,14,0,0
+Monaco,Quali,Esteban Ocon,Haas,-1.0,8.0,15,0,0
+Monaco,Quali,Alexander Albon,Williams,-1.0,10.0,16,0,0
+Monaco,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,16.0,17,0,0
+Monaco,Quali,Lance Stroll,Aston Martin,-1.0,19.0,18,0,0
+Monaco,Quali,Oliver Bearman,Haas,-1.0,17.0,19,0,0
+Monaco,Quali,Nico Hulkenberg,Kick Sauber,-1.0,13.0,20,0,0
+Monaco,Race,Lando Norris,McLaren,1.0,1.0,1,25,25
+Monaco,Race,Max Verstappen,Red Bull Racing,4.0,4.0,2,12,18
+Monaco,Race,Oscar Piastri,McLaren,3.0,3.0,3,15,15
+Monaco,Race,Charles Leclerc,Ferrari,2.0,2.0,4,18,12
+Monaco,Race,Lewis Hamilton,Ferrari,7.0,5.0,5,10,10
+Monaco,Race,Isack Hadjar,Racing Bulls,5.0,6.0,6,8,8
+Monaco,Race,Fernando Alonso,Aston Martin,6.0,20.0,7,0,6
+Monaco,Race,Carlos Sainz,Williams,11.0,10.0,8,1,4
+Monaco,Race,Liam Lawson,Racing Bulls,9.0,8.0,9,4,2
+Monaco,Race,George Russell,Mercedes,14.0,11.0,10,0,1
+Monaco,Race,Esteban Ocon,Haas,8.0,7.0,11,6,0
+Monaco,Race,Alexander Albon,Williams,10.0,9.0,12,2,0
+Monaco,Race,Yuki Tsunoda,Red Bull Racing,12.0,17.0,13,0,0
+Monaco,Race,Franco Colapinto,Alpine,18.0,13.0,14,0,0
+Monaco,Race,Pierre Gasly,Alpine,17.0,20.0,15,0,0
+Monaco,Race,Lance Stroll,Aston Martin,19.0,15.0,16,0,0
+Monaco,Race,Nico Hulkenberg,Kick Sauber,13.0,16.0,17,0,0
+Monaco,Race,Kimi Antonelli,Mercedes,15.0,18.0,18,0,0
+Monaco,Race,Gabriel Bortoleto,Kick Sauber,16.0,14.0,19,0,0
+Monaco,Race,Oliver Bearman,Haas,20.0,12.0,20,0,0
+Netherlands,Quali,Max Verstappen,Red Bull Racing,-1.0,3.0,1,0,0
+Netherlands,Quali,Charles Leclerc,Ferrari,-1.0,6.0,2,0,0
+Netherlands,Quali,Lando Norris,McLaren,-1.0,2.0,3,0,0
+Netherlands,Quali,Oscar Piastri,McLaren,-1.0,1.0,4,0,0
+Netherlands,Quali,George Russell,Mercedes,-1.0,5.0,5,0,0
+Netherlands,Quali,Lewis Hamilton,Ferrari,-1.0,7.0,6,0,0
+Netherlands,Quali,Fernando Alonso,Aston Martin,-1.0,10.0,7,0,0
+Netherlands,Quali,Pierre Gasly,Alpine,-1.0,14.0,8,0,0
+Netherlands,Quali,Oliver Bearman,Haas,-1.0,19.0,9,0,0
+Netherlands,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,12.0,10,0,0
+Netherlands,Quali,Kimi Antonelli,Mercedes,-1.0,11.0,11,0,0
+Netherlands,Quali,Isack Hadjar,Racing Bulls,-1.0,4.0,12,0,0
+Netherlands,Quali,Lance Stroll,Aston Martin,-1.0,20.0,13,0,0
+Netherlands,Quali,Liam Lawson,Racing Bulls,-1.0,8.0,14,0,0
+Netherlands,Quali,Alexander Albon,Williams,-1.0,15.0,15,0,0
+Netherlands,Quali,Franco Colapinto,Alpine,-1.0,16.0,16,0,0
+Netherlands,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,13.0,17,0,0
+Netherlands,Quali,Esteban Ocon,Haas,-1.0,18.0,18,0,0
+Netherlands,Quali,Carlos Sainz,Williams,-1.0,9.0,19,0,0
+Netherlands,Quali,Nico Hulkenberg,Kick Sauber,-1.0,17.0,20,0,0
+Netherlands,Race,Lando Norris,McLaren,2.0,18.0,1,0,25
+Netherlands,Race,Oscar Piastri,McLaren,1.0,1.0,2,25,18
+Netherlands,Race,Max Verstappen,Red Bull Racing,3.0,2.0,3,18,15
+Netherlands,Race,George Russell,Mercedes,5.0,4.0,4,12,12
+Netherlands,Race,Charles Leclerc,Ferrari,6.0,20.0,5,0,10
+Netherlands,Race,Lewis Hamilton,Ferrari,7.0,20.0,6,0,8
+Netherlands,Race,Isack Hadjar,Racing Bulls,4.0,3.0,7,15,6
+Netherlands,Race,Fernando Alonso,Aston Martin,10.0,8.0,8,4,4
+Netherlands,Race,Liam Lawson,Racing Bulls,8.0,12.0,9,0,2
+Netherlands,Race,Carlos Sainz,Williams,9.0,13.0,10,0,1
+Netherlands,Race,Yuki Tsunoda,Red Bull Racing,12.0,9.0,11,2,0
+Netherlands,Race,Kimi Antonelli,Mercedes,11.0,16.0,12,0,0
+Netherlands,Race,Pierre Gasly,Alpine,14.0,17.0,13,0,0
+Netherlands,Race,Franco Colapinto,Alpine,16.0,11.0,14,0,0
+Netherlands,Race,Gabriel Bortoleto,Kick Sauber,13.0,15.0,15,0,0
+Netherlands,Race,Lance Stroll,Aston Martin,19.0,7.0,16,6,0
+Netherlands,Race,Alexander Albon,Williams,15.0,5.0,17,10,0
+Netherlands,Race,Nico Hulkenberg,Kick Sauber,17.0,14.0,18,0,0
+Netherlands,Race,Esteban Ocon,Haas,18.0,10.0,19,1,0
+Netherlands,Race,Oliver Bearman,Haas,20.0,6.0,20,8,0
+Qatar,Quali,Lando Norris,McLaren,-1.0,2.0,1,0,0
+Qatar,Quali,Charles Leclerc,Ferrari,-1.0,10.0,2,0,0
+Qatar,Quali,George Russell,Mercedes,-1.0,4.0,3,0,0
+Qatar,Quali,Oscar Piastri,McLaren,-1.0,1.0,4,0,0
+Qatar,Quali,Max Verstappen,Red Bull Racing,-1.0,3.0,5,0,0
+Qatar,Quali,Fernando Alonso,Aston Martin,-1.0,8.0,6,0,0
+Qatar,Quali,Liam Lawson,Racing Bulls,-1.0,12.0,7,0,0
+Qatar,Quali,Kimi Antonelli,Mercedes,-1.0,5.0,8,0,0
+Qatar,Quali,Lewis Hamilton,Ferrari,-1.0,18.0,9,0,0
+Qatar,Quali,Isack Hadjar,Racing Bulls,-1.0,6.0,10,0,0
+Qatar,Quali,Pierre Gasly,Alpine,-1.0,9.0,11,0,0
+Qatar,Quali,Oliver Bearman,Haas,-1.0,13.0,12,0,0
+Qatar,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,16.0,13,0,0
+Qatar,Quali,Carlos Sainz,Williams,-1.0,7.0,14,0,0
+Qatar,Quali,Franco Colapinto,Alpine,-1.0,20.0,15,0,0
+Qatar,Quali,Nico Hulkenberg,Kick Sauber,-1.0,11.0,16,0,0
+Qatar,Quali,Esteban Ocon,Haas,-1.0,17.0,17,0,0
+Qatar,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,14.0,18,0,0
+Qatar,Quali,Lance Stroll,Aston Martin,-1.0,19.0,19,0,0
+Qatar,Quali,Alexander Albon,Williams,-1.0,15.0,20,0,0
+Qatar,Race,Max Verstappen,Red Bull Racing,3.0,1.0,1,25,25
+Qatar,Race,Oscar Piastri,McLaren,1.0,2.0,2,18,18
+Qatar,Race,Lando Norris,McLaren,2.0,4.0,3,12,15
+Qatar,Race,George Russell,Mercedes,4.0,6.0,4,8,12
+Qatar,Race,Kimi Antonelli,Mercedes,5.0,5.0,5,10,10
+Qatar,Race,Isack Hadjar,Racing Bulls,6.0,18.0,6,0,8
+Qatar,Race,Charles Leclerc,Ferrari,10.0,8.0,7,4,6
+Qatar,Race,Fernando Alonso,Aston Martin,8.0,7.0,8,6,4
+Qatar,Race,Pierre Gasly,Alpine,9.0,16.0,9,0,2
+Qatar,Race,Carlos Sainz,Williams,7.0,3.0,10,15,1
+Qatar,Race,Oliver Bearman,Haas,13.0,20.0,11,0,0
+Qatar,Race,Nico Hulkenberg,Kick Sauber,11.0,20.0,12,0,0
+Qatar,Race,Liam Lawson,Racing Bulls,12.0,9.0,13,2,0
+Qatar,Race,Lewis Hamilton,Ferrari,17.0,12.0,14,0,0
+Qatar,Race,Yuki Tsunoda,Red Bull Racing,15.0,10.0,15,1,0
+Qatar,Race,Lance Stroll,Aston Martin,18.0,17.0,16,0,0
+Qatar,Race,Esteban Ocon,Haas,16.0,15.0,17,0,0
+Qatar,Race,Franco Colapinto,Alpine,20.0,14.0,18,0,0
+Qatar,Race,Alexander Albon,Williams,14.0,11.0,19,0,0
+Qatar,Race,Gabriel Bortoleto,Kick Sauber,19.0,13.0,20,0,0
+Qatar,Sprint,George Russell,Mercedes,2.0,2.0,1,7,8
+Qatar,Sprint,Oscar Piastri,McLaren,1.0,1.0,2,8,7
+Qatar,Sprint,Lando Norris,McLaren,3.0,3.0,3,6,6
+Qatar,Sprint,Max Verstappen,Red Bull Racing,6.0,4.0,4,5,5
+Qatar,Sprint,Fernando Alonso,Aston Martin,4.0,7.0,5,2,4
+Qatar,Sprint,Kimi Antonelli,Mercedes,7.0,6.0,6,3,3
+Qatar,Sprint,Charles Leclerc,Ferrari,9.0,13.0,7,0,2
+Qatar,Sprint,Yuki Tsunoda,Red Bull Racing,5.0,5.0,8,4,1
+Qatar,Sprint,Carlos Sainz,Williams,8.0,8.0,9,1,0
+Qatar,Sprint,Isack Hadjar,Racing Bulls,11.0,9.0,10,0,0
+Qatar,Sprint,Lewis Hamilton,Ferrari,18.0,17.0,11,0,0
+Qatar,Sprint,Gabriel Bortoleto,Kick Sauber,13.0,11.0,12,0,0
+Qatar,Sprint,Alexander Albon,Williams,10.0,10.0,13,0,0
+Qatar,Sprint,Oliver Bearman,Haas,12.0,12.0,14,0,0
+Qatar,Sprint,Esteban Ocon,Haas,15.0,15.0,15,0,0
+Qatar,Sprint,Pierre Gasly,Alpine,19.0,18.0,16,0,0
+Qatar,Sprint,Franco Colapinto,Alpine,20.0,20.0,17,0,0
+Qatar,Sprint,Lance Stroll,Aston Martin,17.0,19.0,18,0,0
+Qatar,Sprint,Liam Lawson,Racing Bulls,16.0,14.0,19,0,0
+Qatar,Sprint,Nico Hulkenberg,Kick Sauber,14.0,16.0,20,0,0
+Qatar,Sprint Quali,Max Verstappen,Red Bull Racing,-1.0,6.0,1,0,0
+Qatar,Sprint Quali,Oscar Piastri,McLaren,-1.0,1.0,2,0,0
+Qatar,Sprint Quali,Lando Norris,McLaren,-1.0,3.0,3,0,0
+Qatar,Sprint Quali,George Russell,Mercedes,-1.0,2.0,4,0,0
+Qatar,Sprint Quali,Charles Leclerc,Ferrari,-1.0,9.0,5,0,0
+Qatar,Sprint Quali,Fernando Alonso,Aston Martin,-1.0,4.0,6,0,0
+Qatar,Sprint Quali,Kimi Antonelli,Mercedes,-1.0,7.0,7,0,0
+Qatar,Sprint Quali,Lewis Hamilton,Ferrari,-1.0,18.0,8,0,0
+Qatar,Sprint Quali,Pierre Gasly,Alpine,-1.0,19.0,9,0,0
+Qatar,Sprint Quali,Isack Hadjar,Racing Bulls,-1.0,11.0,10,0,0
+Qatar,Sprint Quali,Carlos Sainz,Williams,-1.0,8.0,11,0,0
+Qatar,Sprint Quali,Alexander Albon,Williams,-1.0,10.0,12,0,0
+Qatar,Sprint Quali,Yuki Tsunoda,Red Bull Racing,-1.0,5.0,13,0,0
+Qatar,Sprint Quali,Liam Lawson,Racing Bulls,-1.0,17.0,14,0,0
+Qatar,Sprint Quali,Gabriel Bortoleto,Kick Sauber,-1.0,13.0,15,0,0
+Qatar,Sprint Quali,Nico Hulkenberg,Kick Sauber,-1.0,14.0,16,0,0
+Qatar,Sprint Quali,Lance Stroll,Aston Martin,-1.0,16.0,17,0,0
+Qatar,Sprint Quali,Franco Colapinto,Alpine,-1.0,20.0,18,0,0
+Qatar,Sprint Quali,Oliver Bearman,Haas,-1.0,12.0,19,0,0
+Qatar,Sprint Quali,Esteban Ocon,Haas,-1.0,15.0,20,0,0
+Saudi Arabia,Quali,Max Verstappen,Red Bull Racing,-1.0,1.0,1,0,0
+Saudi Arabia,Quali,Charles Leclerc,Ferrari,-1.0,4.0,2,0,0
+Saudi Arabia,Quali,George Russell,Mercedes,-1.0,3.0,3,0,0
+Saudi Arabia,Quali,Oscar Piastri,McLaren,-1.0,2.0,4,0,0
+Saudi Arabia,Quali,Lando Norris,McLaren,-1.0,10.0,5,0,0
+Saudi Arabia,Quali,Lewis Hamilton,Ferrari,-1.0,7.0,6,0,0
+Saudi Arabia,Quali,Kimi Antonelli,Mercedes,-1.0,5.0,7,0,0
+Saudi Arabia,Quali,Fernando Alonso,Aston Martin,-1.0,13.0,8,0,0
+Saudi Arabia,Quali,Isack Hadjar,Racing Bulls,-1.0,14.0,9,0,0
+Saudi Arabia,Quali,Pierre Gasly,Alpine,-1.0,9.0,10,0,0
+Saudi Arabia,Quali,Esteban Ocon,Haas,-1.0,19.0,11,0,0
+Saudi Arabia,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,8.0,12,0,0
+Saudi Arabia,Quali,Oliver Bearman,Haas,-1.0,15.0,13,0,0
+Saudi Arabia,Quali,Jack Doohan,Alpine,-1.0,17.0,14,0,0
+Saudi Arabia,Quali,Nico Hulkenberg,Kick Sauber,-1.0,18.0,15,0,0
+Saudi Arabia,Quali,Liam Lawson,Racing Bulls,-1.0,12.0,16,0,0
+Saudi Arabia,Quali,Alexander Albon,Williams,-1.0,11.0,17,0,0
+Saudi Arabia,Quali,Carlos Sainz,Williams,-1.0,6.0,18,0,0
+Saudi Arabia,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,20.0,19,0,0
+Saudi Arabia,Quali,Lance Stroll,Aston Martin,-1.0,16.0,20,0,0
+Saudi Arabia,Race,Max Verstappen,Red Bull Racing,1.0,2.0,1,18,25
+Saudi Arabia,Race,George Russell,Mercedes,3.0,5.0,2,10,18
+Saudi Arabia,Race,Oscar Piastri,McLaren,2.0,1.0,3,25,15
+Saudi Arabia,Race,Charles Leclerc,Ferrari,4.0,3.0,4,15,12
+Saudi Arabia,Race,Kimi Antonelli,Mercedes,5.0,6.0,5,8,10
+Saudi Arabia,Race,Lando Norris,McLaren,10.0,4.0,6,12,8
+Saudi Arabia,Race,Lewis Hamilton,Ferrari,7.0,7.0,7,6,6
+Saudi Arabia,Race,Yuki Tsunoda,Red Bull Racing,8.0,20.0,8,0,4
+Saudi Arabia,Race,Pierre Gasly,Alpine,9.0,20.0,9,0,2
+Saudi Arabia,Race,Carlos Sainz,Williams,6.0,8.0,10,4,1
+Saudi Arabia,Race,Fernando Alonso,Aston Martin,13.0,11.0,11,0,0
+Saudi Arabia,Race,Alexander Albon,Williams,11.0,9.0,12,2,0
+Saudi Arabia,Race,Liam Lawson,Racing Bulls,12.0,12.0,13,0,0
+Saudi Arabia,Race,Oliver Bearman,Haas,15.0,13.0,14,0,0
+Saudi Arabia,Race,Lance Stroll,Aston Martin,16.0,16.0,15,0,0
+Saudi Arabia,Race,Isack Hadjar,Racing Bulls,14.0,10.0,16,1,0
+Saudi Arabia,Race,Esteban Ocon,Haas,19.0,14.0,17,0,0
+Saudi Arabia,Race,Jack Doohan,Alpine,17.0,17.0,18,0,0
+Saudi Arabia,Race,Nico Hulkenberg,Kick Sauber,18.0,15.0,19,0,0
+Saudi Arabia,Race,Gabriel Bortoleto,Kick Sauber,20.0,18.0,20,0,0
+Singapore,Quali,Max Verstappen,Red Bull Racing,-1.0,2.0,1,0,0
+Singapore,Quali,Lando Norris,McLaren,-1.0,5.0,2,0,0
+Singapore,Quali,Charles Leclerc,Ferrari,-1.0,7.0,3,0,0
+Singapore,Quali,Oscar Piastri,McLaren,-1.0,3.0,4,0,0
+Singapore,Quali,George Russell,Mercedes,-1.0,1.0,5,0,0
+Singapore,Quali,Lewis Hamilton,Ferrari,-1.0,6.0,6,0,0
+Singapore,Quali,Kimi Antonelli,Mercedes,-1.0,4.0,7,0,0
+Singapore,Quali,Fernando Alonso,Aston Martin,-1.0,10.0,8,0,0
+Singapore,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,13.0,9,0,0
+Singapore,Quali,Liam Lawson,Racing Bulls,-1.0,12.0,10,0,0
+Singapore,Quali,Isack Hadjar,Racing Bulls,-1.0,8.0,11,0,0
+Singapore,Quali,Carlos Sainz,Williams,-1.0,20.0,12,0,0
+Singapore,Quali,Franco Colapinto,Alpine,-1.0,16.0,13,0,0
+Singapore,Quali,Nico Hulkenberg,Kick Sauber,-1.0,11.0,14,0,0
+Singapore,Quali,Oliver Bearman,Haas,-1.0,9.0,15,0,0
+Singapore,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,14.0,16,0,0
+Singapore,Quali,Pierre Gasly,Alpine,-1.0,18.0,17,0,0
+Singapore,Quali,Alexander Albon,Williams,-1.0,20.0,18,0,0
+Singapore,Quali,Esteban Ocon,Haas,-1.0,17.0,19,0,0
+Singapore,Quali,Lance Stroll,Aston Martin,-1.0,15.0,20,0,0
+Singapore,Race,Max Verstappen,Red Bull Racing,2.0,2.0,1,18,25
+Singapore,Race,George Russell,Mercedes,1.0,1.0,2,25,18
+Singapore,Race,Kimi Antonelli,Mercedes,4.0,5.0,3,10,15
+Singapore,Race,Oscar Piastri,McLaren,3.0,4.0,4,12,12
+Singapore,Race,Lando Norris,McLaren,5.0,3.0,5,15,10
+Singapore,Race,Charles Leclerc,Ferrari,7.0,6.0,6,8,8
+Singapore,Race,Lewis Hamilton,Ferrari,6.0,8.0,7,4,6
+Singapore,Race,Isack Hadjar,Racing Bulls,8.0,11.0,8,0,4
+Singapore,Race,Oliver Bearman,Haas,9.0,9.0,9,2,2
+Singapore,Race,Yuki Tsunoda,Red Bull Racing,13.0,12.0,10,0,1
+Singapore,Race,Liam Lawson,Racing Bulls,12.0,15.0,11,0,0
+Singapore,Race,Fernando Alonso,Aston Martin,10.0,7.0,12,6,0
+Singapore,Race,Carlos Sainz,Williams,18.0,10.0,13,1,0
+Singapore,Race,Nico Hulkenberg,Kick Sauber,11.0,20.0,14,0,0
+Singapore,Race,Franco Colapinto,Alpine,16.0,16.0,15,0,0
+Singapore,Race,Lance Stroll,Aston Martin,15.0,13.0,16,0,0
+Singapore,Race,Alexander Albon,Williams,20.0,14.0,17,0,0
+Singapore,Race,Gabriel Bortoleto,Kick Sauber,14.0,17.0,18,0,0
+Singapore,Race,Pierre Gasly,Alpine,19.0,19.0,19,0,0
+Singapore,Race,Esteban Ocon,Haas,17.0,18.0,20,0,0
+Spain,Quali,Max Verstappen,Red Bull Racing,-1.0,3.0,1,0,0
+Spain,Quali,Lando Norris,McLaren,-1.0,2.0,2,0,0
+Spain,Quali,Oscar Piastri,McLaren,-1.0,1.0,3,0,0
+Spain,Quali,Charles Leclerc,Ferrari,-1.0,7.0,4,0,0
+Spain,Quali,Lewis Hamilton,Ferrari,-1.0,5.0,5,0,0
+Spain,Quali,George Russell,Mercedes,-1.0,4.0,6,0,0
+Spain,Quali,Fernando Alonso,Aston Martin,-1.0,10.0,7,0,0
+Spain,Quali,Isack Hadjar,Racing Bulls,-1.0,9.0,8,0,0
+Spain,Quali,Esteban Ocon,Haas,-1.0,17.0,9,0,0
+Spain,Quali,Kimi Antonelli,Mercedes,-1.0,6.0,10,0,0
+Spain,Quali,Carlos Sainz,Williams,-1.0,18.0,11,0,0
+Spain,Quali,Pierre Gasly,Alpine,-1.0,8.0,12,0,0
+Spain,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,20.0,13,0,0
+Spain,Quali,Liam Lawson,Racing Bulls,-1.0,13.0,14,0,0
+Spain,Quali,Lance Stroll,Aston Martin,-1.0,14.0,15,0,0
+Spain,Quali,Nico Hulkenberg,Kick Sauber,-1.0,16.0,16,0,0
+Spain,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,12.0,17,0,0
+Spain,Quali,Alexander Albon,Williams,-1.0,11.0,18,0,0
+Spain,Quali,Franco Colapinto,Alpine,-1.0,19.0,19,0,0
+Spain,Quali,Oliver Bearman,Haas,-1.0,15.0,20,0,0
+Spain,Race,Max Verstappen,Red Bull Racing,3.0,10.0,1,1,25
+Spain,Race,Lando Norris,McLaren,2.0,2.0,2,18,18
+Spain,Race,Oscar Piastri,McLaren,1.0,1.0,3,25,15
+Spain,Race,George Russell,Mercedes,4.0,4.0,4,12,12
+Spain,Race,Lewis Hamilton,Ferrari,5.0,6.0,5,8,10
+Spain,Race,Charles Leclerc,Ferrari,7.0,3.0,6,15,8
+Spain,Race,Kimi Antonelli,Mercedes,6.0,20.0,7,0,6
+Spain,Race,Isack Hadjar,Racing Bulls,9.0,7.0,8,6,4
+Spain,Race,Pierre Gasly,Alpine,8.0,8.0,9,4,2
+Spain,Race,Alexander Albon,Williams,11.0,20.0,10,0,1
+Spain,Race,Carlos Sainz,Williams,17.0,14.0,11,0,0
+Spain,Race,Fernando Alonso,Aston Martin,10.0,9.0,12,2,0
+Spain,Race,Franco Colapinto,Alpine,18.0,15.0,13,0,0
+Spain,Race,Liam Lawson,Racing Bulls,13.0,11.0,14,0,0
+Spain,Race,Gabriel Bortoleto,Kick Sauber,12.0,12.0,15,0,0
+Spain,Race,Esteban Ocon,Haas,16.0,16.0,16,0,0
+Spain,Race,Nico Hulkenberg,Kick Sauber,15.0,5.0,17,10,0
+Spain,Race,Oliver Bearman,Haas,14.0,17.0,18,0,0
+Spain,Race,Yuki Tsunoda,Red Bull Racing,19.0,13.0,19,0,0
+United States,Quali,Max Verstappen,Red Bull Racing,-1.0,1.0,1,0,0
+United States,Quali,George Russell,Mercedes,-1.0,4.0,2,0,0
+United States,Quali,Lando Norris,McLaren,-1.0,2.0,3,0,0
+United States,Quali,Charles Leclerc,Ferrari,-1.0,3.0,4,0,0
+United States,Quali,Oscar Piastri,McLaren,-1.0,6.0,5,0,0
+United States,Quali,Lewis Hamilton,Ferrari,-1.0,5.0,6,0,0
+United States,Quali,Kimi Antonelli,Mercedes,-1.0,7.0,7,0,0
+United States,Quali,Yuki Tsunoda,Red Bull Racing,-1.0,13.0,8,0,0
+United States,Quali,Fernando Alonso,Aston Martin,-1.0,10.0,9,0,0
+United States,Quali,Franco Colapinto,Alpine,-1.0,15.0,10,0,0
+United States,Quali,Liam Lawson,Racing Bulls,-1.0,12.0,11,0,0
+United States,Quali,Nico Hulkenberg,Kick Sauber,-1.0,11.0,12,0,0
+United States,Quali,Oliver Bearman,Haas,-1.0,8.0,13,0,0
+United States,Quali,Isack Hadjar,Racing Bulls,-1.0,20.0,14,0,0
+United States,Quali,Lance Stroll,Aston Martin,-1.0,18.0,15,0,0
+United States,Quali,Gabriel Bortoleto,Kick Sauber,-1.0,16.0,16,0,0
+United States,Quali,Carlos Sainz,Williams,-1.0,9.0,17,0,0
+United States,Quali,Pierre Gasly,Alpine,-1.0,14.0,18,0,0
+United States,Quali,Esteban Ocon,Haas,-1.0,17.0,19,0,0
+United States,Quali,Alexander Albon,Williams,-1.0,19.0,20,0,0
+United States,Race,Max Verstappen,Red Bull Racing,1.0,1.0,1,25,25
+United States,Race,Lando Norris,McLaren,2.0,2.0,2,18,18
+United States,Race,George Russell,Mercedes,4.0,6.0,3,8,15
+United States,Race,Charles Leclerc,Ferrari,3.0,3.0,4,15,12
+United States,Race,Lewis Hamilton,Ferrari,5.0,4.0,5,12,10
+United States,Race,Kimi Antonelli,Mercedes,7.0,13.0,6,0,8
+United States,Race,Oscar Piastri,McLaren,6.0,5.0,7,10,6
+United States,Race,Carlos Sainz,Williams,9.0,20.0,8,0,4
+United States,Race,Oliver Bearman,Haas,8.0,9.0,9,2,2
+United States,Race,Yuki Tsunoda,Red Bull Racing,13.0,7.0,10,6,1
+United States,Race,Fernando Alonso,Aston Martin,10.0,10.0,11,1,0
+United States,Race,Liam Lawson,Racing Bulls,12.0,11.0,12,0,0
+United States,Race,Pierre Gasly,Alpine,14.0,19.0,13,0,0
+United States,Race,Lance Stroll,Aston Martin,19.0,12.0,14,0,0
+United States,Race,Franco Colapinto,Alpine,15.0,17.0,15,0,0
+United States,Race,Nico Hulkenberg,Kick Sauber,11.0,8.0,16,4,0
+United States,Race,Isack Hadjar,Racing Bulls,20.0,16.0,17,0,0
+United States,Race,Gabriel Bortoleto,Kick Sauber,16.0,18.0,18,0,0
+United States,Race,Alexander Albon,Williams,18.0,14.0,19,0,0
+United States,Race,Esteban Ocon,Haas,17.0,15.0,20,0,0
+United States,Sprint,Max Verstappen,Red Bull Racing,1.0,1.0,1,8,8
+United States,Sprint,Lando Norris,McLaren,2.0,20.0,2,0,7
+United States,Sprint,Oscar Piastri,McLaren,3.0,20.0,3,0,6
+United States,Sprint,George Russell,Mercedes,5.0,2.0,4,7,5
+United States,Sprint,Lewis Hamilton,Ferrari,8.0,4.0,5,5,4
+United States,Sprint,Charles Leclerc,Ferrari,10.0,5.0,6,4,3
+United States,Sprint,Nico Hulkenberg,Kick Sauber,4.0,13.0,7,0,2
+United States,Sprint,Fernando Alonso,Aston Martin,6.0,20.0,8,0,1
+United States,Sprint,Kimi Antonelli,Mercedes,11.0,8.0,9,1,0
+United States,Sprint,Alexander Albon,Williams,9.0,6.0,10,3,0
+United States,Sprint,Carlos Sainz,Williams,7.0,3.0,11,6,0
+United States,Sprint,Pierre Gasly,Alpine,13.0,10.0,12,0,0
+United States,Sprint,Yuki Tsunoda,Red Bull Racing,18.0,7.0,13,2,0
+United States,Sprint,Isack Hadjar,Racing Bulls,12.0,12.0,14,0,0
+United States,Sprint,Lance Stroll,Aston Martin,14.0,20.0,15,0,0
+United States,Sprint,Liam Lawson,Racing Bulls,15.0,9.0,16,0,0
+United States,Sprint,Franco Colapinto,Alpine,17.0,14.0,17,0,0
+United States,Sprint,Oliver Bearman,Haas,16.0,15.0,18,0,0
+United States,Sprint,Gabriel Bortoleto,Kick Sauber,20.0,11.0,19,0,0
+United States,Sprint,Esteban Ocon,Haas,19.0,20.0,20,0,0
+United States,Sprint Quali,Max Verstappen,Red Bull Racing,-1.0,1.0,1,0,0
+United States,Sprint Quali,Lando Norris,McLaren,-1.0,2.0,2,0,0
+United States,Sprint Quali,Charles Leclerc,Ferrari,-1.0,10.0,3,0,0
+United States,Sprint Quali,Oscar Piastri,McLaren,-1.0,3.0,4,0,0
+United States,Sprint Quali,George Russell,Mercedes,-1.0,5.0,5,0,0
+United States,Sprint Quali,Lewis Hamilton,Ferrari,-1.0,8.0,6,0,0
+United States,Sprint Quali,Kimi Antonelli,Mercedes,-1.0,11.0,7,0,0
+United States,Sprint Quali,Yuki Tsunoda,Red Bull Racing,-1.0,18.0,8,0,0
+United States,Sprint Quali,Fernando Alonso,Aston Martin,-1.0,6.0,9,0,0
+United States,Sprint Quali,Isack Hadjar,Racing Bulls,-1.0,12.0,10,0,0
+United States,Sprint Quali,Carlos Sainz,Williams,-1.0,7.0,11,0,0
+United States,Sprint Quali,Alexander Albon,Williams,-1.0,9.0,12,0,0
+United States,Sprint Quali,Liam Lawson,Racing Bulls,-1.0,15.0,13,0,0
+United States,Sprint Quali,Oliver Bearman,Haas,-1.0,16.0,14,0,0
+United States,Sprint Quali,Nico Hulkenberg,Kick Sauber,-1.0,4.0,15,0,0
+United States,Sprint Quali,Pierre Gasly,Alpine,-1.0,13.0,16,0,0
+United States,Sprint Quali,Franco Colapinto,Alpine,-1.0,17.0,17,0,0
+United States,Sprint Quali,Lance Stroll,Aston Martin,-1.0,14.0,18,0,0
+United States,Sprint Quali,Esteban Ocon,Haas,-1.0,19.0,19,0,0
+United States,Sprint Quali,Gabriel Bortoleto,Kick Sauber,-1.0,20.0,20,0,0

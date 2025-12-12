@@ -1,0 +1,34 @@
+🏎️ EXPERTNÍ ANALÝZA PŘESNOSTI MODELU (F1 2025)
+=================================================
+
+1. CELKOVÁ PŘESNOST MODELU (MAE)
+   🔹 Celková chyba modelu: 3.66 pozic
+   🔹 Přesnost v Závodech:  3.57 pozic
+   🔹 Přesnost v Kvalifikaci: 3.74 pozic
+   🔹 Přesnost ve Sprintech: 3.88 pozic
+
+2. HODNOCENÍ PŘESNOSTI - JEZDCI
+   ✅ Nejpřesnější trefa (Body):   Jack Doohan (Odchylka jen +0 b.)
+   ❌ Největší omyl (Body):        Max Verstappen (Odchylka +88 b.)
+   ✅ Nejpřesnější trefa (Pozice): Oscar Piastri (Odchylka +0 pozic)
+   ❌ Největší omyl (Pozice):      Alexander Albon (Odchylka +8 pozic)
+
+3. HODNOCENÍ PŘESNOSTI - TÝMY (KONSTRUKTÉŘI)
+   ✅ Nejpřesnější trefa (Body):   Alpine (Odchylka jen -8 b.)
+   ❌ Největší omyl (Body):        Williams (Odchylka -90 b.)
+   ✅ Nejpřesnější trefa (Pozice): McLaren (Odchylka +0 pozic)
+   ❌ Největší omyl (Pozice):      Williams (Odchylka +2 pozic)
+
+4. PSYCHOLOGIE MODELU (BIAS)
+   ❤️  MILÁČEK MODELU (Nejvíce přeceněný): Max Verstappen (Model čekal o 88 bodů víc)
+   💔  PODCEŇOVANÝ HRDINA (Největší překvapení): Alexander Albon (Získal o 65 bodů víc, než model čekal)
+
+5. ELITNÍ SHODA (TIER ACCURACY)
+   🎯 Model správně identifikoval 8 z 10 jezdců v TOP 10.
+      (To ukazuje, zda model chápe, kdo patří do špičky, i když netrefí přesné pořadí.)
+
+6. ANALÝZA ZÁVODŮ
+   🏆 NOSTRADAMUS AWARD (Nejlépe predikovaný): GP Japan (Chyba jen 1.50 poz.)
+   💥 CHAOS AWARD (Nejhůře predikovaný):       GP Netherlands (Chyba 5.95 poz.)
+7. SCHOPNOST ODHADNOUT 'BEDNU' (TOP 3)
+   Průměrně model uhodl 2.1 ze 3 jezdců na pódiu.
